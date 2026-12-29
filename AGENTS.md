@@ -20,7 +20,8 @@ React and Tailwind CSS 4. Build screens only from its components and tokens.
 - Set space between items with `gap` on the parent, not with margins on the items.
 - Use the size classes `text-sm`, `rounded-lg`, `shadow-md`, and `border`. Never use fixed values
   for these.
-- Use the `layout-grid` class for the columns of a page.
+- Use the `layout-grid` class for the columns of a page, also for a row of cards.
+- When saving or loading fails, say so in `alert` or `FieldError`, never in the same gray text as good news.
 - Use icons from `lucide-react`.
 - Underline links in running text, and leave their color as it is.
 - Use one `h1` on a page, and do not skip heading levels.

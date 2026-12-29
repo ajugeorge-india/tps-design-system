@@ -2,8 +2,8 @@
 status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
-adviceHash: 8271cb3bffaf4be7
-sourceHash: cc13d4988d10197e
+adviceHash: f9be0c7bf7a1536e
+sourceHash: 727aff8f3a430a46
 ---
 
 # button
@@ -85,10 +85,10 @@ import { Button, buttonVariants } from "@/components/ui/button"
 - **B1** **Must:** Set `type="submit"` on the button that sends a form. Without it, the button does nothing in a form.
 - **B2** **Must:** Use only one `default` button in each section of a page, and one in each dialog. Use `outline` or `ghost` for the others.
 - **B3** **Must:** Use `destructive` only for actions that delete something or cannot be undone.
-- **B4** **Must:** Start the label with a verb and say what will happen, such as "Save changes" or "Delete project". Never use "Click here", "Submit", "OK", or "Yes".
+- **B4** **Must:** Start the label with a verb and say what will happen, such as "Save changes" or "Delete project". Never use "Click here", "Submit", "OK", or "Yes". Write "Return to address", not "Back to address".
 - **B5** **Must:** Give a button that shows only an icon an `icon` size and an `aria-label` that names the action.
 - **B6** **Must:** When a button is disabled, say near it why, and what to do to turn it on. If that is not possible, leave it on and show an error when it is pressed.
-- **B7** **Must:** While an action is running, show the loading state, so that people know it started and cannot start it twice.
+- **B7** **Must:** While an action is running, show the loading state, so that people know it started and cannot start it twice. Until it ends, also turn off other buttons that would change the same thing.
 - **B8** **Must:** For a link that looks like a button, use `<a className={cn(buttonVariants({ variant: "outline" }))}>`. Do not render `Button` as a link. Import `cn` from `"cn"`. Without it, the border is lost.
 - **B9** **Must:** Beside text, add `data-icon="inline-start"` or `data-icon="inline-end"` to the icon. Do not set the size of the icon.
 - **B10** **Advice:** Use sentence case, and keep the label to about three words.

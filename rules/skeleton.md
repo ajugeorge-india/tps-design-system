@@ -2,8 +2,8 @@
 status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
-adviceHash: 11ebee7f094db678
-sourceHash: cbf689a86e98253f
+adviceHash: 8b738fa5de34241d
+sourceHash: d467d4765de520b3
 ---
 
 # skeleton
@@ -52,7 +52,7 @@ None.
 
 ## Rules
 
-- **SK1** **Must:** Match the size and place of the real content with classes such as `h-4 w-48` and `size-12 rounded-full`.
+- **SK1** **Must:** Match the size and place of the real content. Put the bars in the same components as the content, such as `Item` with `ItemMedia` and `ItemContent`, and set only the size of each bar, such as `h-4 w-48` or `size-8 rounded-full`.
 - **SK2** **Must:** Put the whole group in one element with `role="status"` and `aria-label="Loading"`.
 - **SK3** **Must:** Keep headings and buttons that are already known. Use bars only for what is missing.
 - **SK4** **Advice:** Show about as many rows as people will get, up to five.
@@ -64,16 +64,26 @@ None.
 ## Correct example
 
 ```tsx
+import { Item, ItemContent, ItemGroup, ItemMedia } from "@/components/ui/item"
 import { Skeleton } from "@/components/ui/skeleton"
 
+// The people will show in the same `Item`, so nothing moves when they arrive.
 export default function Example() {
   return (
-    <div role="status" aria-label="Loading people" className="flex items-center gap-4">
-      <Skeleton className="size-12 rounded-full" />
-      <div className="flex flex-col gap-2">
-        <Skeleton className="h-4 w-48" />
-        <Skeleton className="h-4 w-32" />
-      </div>
+    <div role="status" aria-label="Loading people">
+      <ItemGroup aria-hidden="true">
+        {[1, 2, 3].map((row) => (
+          <Item key={row} variant="outline">
+            <ItemMedia>
+              <Skeleton className="size-8 rounded-full" />
+            </ItemMedia>
+            <ItemContent>
+              <Skeleton className="h-4 w-32" />
+              <Skeleton className="h-4 w-48 max-w-full" />
+            </ItemContent>
+          </Item>
+        ))}
+      </ItemGroup>
     </div>
   )
 }

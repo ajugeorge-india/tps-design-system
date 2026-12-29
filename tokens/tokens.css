@@ -1,17 +1,17 @@
 /* Generated from design-system.json. Do not edit by hand. */
 :root {
-  --brand-1: oklch(0.993 0.0038 355.2);
-  --brand-2: oklch(0.982 0.0098 355.2);
-  --brand-3: oklch(0.955 0.025 355.2);
-  --brand-4: oklch(0.93 0.0398 355.2);
-  --brand-5: oklch(0.905 0.0553 355.2);
-  --brand-6: oklch(0.875 0.0749 355.2);
-  --brand-7: oklch(0.83 0.1067 355.2);
-  --brand-8: oklch(0.76 0.1626 355.2);
-  --brand-9: oklch(0.6654 0.254 355.2);
-  --brand-10: oklch(0.6154 0.2525 355.2);
-  --brand-11: oklch(0.5 0.2052 355.2);
-  --brand-12: oklch(0.25 0.1026 355.2);
+  --brand-1: oklch(0.993 0.0032 263.19);
+  --brand-2: oklch(0.982 0.0084 263.19);
+  --brand-3: oklch(0.955 0.0212 263.19);
+  --brand-4: oklch(0.93 0.0334 263.19);
+  --brand-5: oklch(0.905 0.0457 263.19);
+  --brand-6: oklch(0.875 0.0609 263.19);
+  --brand-7: oklch(0.83 0.0843 263.19);
+  --brand-8: oklch(0.76 0.1223 263.19);
+  --brand-9: oklch(0.5325 0.2563 263.19);
+  --brand-10: oklch(0.4825 0.2481 263.19);
+  --brand-11: oklch(0.5 0.2435 263.19);
+  --brand-12: oklch(0.25 0.1281 263.19);
   --neutral-1: oklch(0.993 0 0);
   --neutral-2: oklch(0.982 0 0);
   --neutral-3: oklch(0.955 0 0);
@@ -50,18 +50,18 @@
 }
 
 .dark {
-  --brand-1: oklch(0.165 0.0305 355.2);
-  --brand-2: oklch(0.195 0.0406 355.2);
-  --brand-3: oklch(0.235 0.0711 355.2);
-  --brand-4: oklch(0.265 0.0965 355.2);
-  --brand-5: oklch(0.295 0.1169 355.2);
-  --brand-6: oklch(0.335 0.1372 355.2);
-  --brand-7: oklch(0.39 0.16 355.2);
-  --brand-8: oklch(0.48 0.1969 355.2);
-  --brand-9: oklch(0.6654 0.254 355.2);
-  --brand-10: oklch(0.6154 0.2525 355.2);
-  --brand-11: oklch(0.77 0.154 355.2);
-  --brand-12: oklch(0.94 0.0338 355.2);
+  --brand-1: oklch(0.165 0.0308 263.19);
+  --brand-2: oklch(0.195 0.041 263.19);
+  --brand-3: oklch(0.235 0.0718 263.19);
+  --brand-4: oklch(0.265 0.0974 263.19);
+  --brand-5: oklch(0.295 0.1179 263.19);
+  --brand-6: oklch(0.335 0.1384 263.19);
+  --brand-7: oklch(0.39 0.164 263.19);
+  --brand-8: oklch(0.48 0.205 263.19);
+  --brand-9: oklch(0.5325 0.2563 263.19);
+  --brand-10: oklch(0.4825 0.2481 263.19);
+  --brand-11: oklch(0.77 0.1168 263.19);
+  --brand-12: oklch(0.94 0.0285 263.19);
   --neutral-1: oklch(0.165 0 0);
   --neutral-2: oklch(0.195 0 0);
   --neutral-3: oklch(0.235 0 0);
@@ -86,13 +86,13 @@
   --destructive-10: oklch(0.5271 0.215 27.33);
   --destructive-11: oklch(0.77 0.1358 27.33);
   --destructive-12: oklch(0.94 0.0302 27.33);
-  --elevation-2xs: 0 1px 0px 0px oklch(0 0 0 / 0.15);
-  --elevation-xs: 0 1px 1.04px 0px oklch(0 0 0 / 0.15);
-  --elevation-sm: 0 1px 1.56px 0px oklch(0 0 0 / 0.3);
-  --elevation-md: 0 4px 3.12px -1px oklch(0 0 0 / 0.3);
-  --elevation-lg: 0 10px 7.8px -3px oklch(0 0 0 / 0.3);
-  --elevation-xl: 0 20px 13px -5px oklch(0 0 0 / 0.3);
-  --elevation-2xl: 0 25px 26px -12px oklch(0 0 0 / 0.75);
+  --elevation-2xs: 0 1px 0px 0px oklch(0 0 0 / 0.09);
+  --elevation-xs: 0 1px 0.96px 0px oklch(0 0 0 / 0.09);
+  --elevation-sm: 0 1px 1.44px 0px oklch(0 0 0 / 0.18);
+  --elevation-md: 0 4px 2.88px -1px oklch(0 0 0 / 0.18);
+  --elevation-lg: 0 10px 7.2px -3px oklch(0 0 0 / 0.18);
+  --elevation-xl: 0 20px 12px -5px oklch(0 0 0 / 0.18);
+  --elevation-2xl: 0 25px 24px -12px oklch(0 0 0 / 0.45);
 }
 
 @utility layout-grid {

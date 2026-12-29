@@ -2,7 +2,7 @@
 status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
-adviceHash: 2c6590d82816fada
+adviceHash: 5a01d7c3053dc85d
 sourceHash: ae6376d53efe0425
 ---
 
@@ -61,7 +61,7 @@ None.
 ## Rules
 
 - **PR1** **Must:** Name the task with `ProgressLabel`, or with `aria-label` on `Progress` if the name is written elsewhere.
-- **PR2** **Must:** Never let the bar go back.
+- **PR2** **Must:** Never let the bar go back. For the steps of a form, count the finished steps, so that the bar is not full before the last one is done. There it may go back with the person.
 - **PR3** **Must:** When the task is done, replace the bar with the result.
 - **PR4** **Advice:** Show the number with `ProgressValue` when a task takes longer than a few seconds.
 

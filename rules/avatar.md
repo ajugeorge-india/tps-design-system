@@ -2,8 +2,8 @@
 status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
-adviceHash: 4c5720ce2951b7be
-sourceHash: 253e8adb6b136400
+adviceHash: 77b1e5cb3fc7ec12
+sourceHash: fd9a8566dc1ba46c
 ---
 
 # avatar
@@ -67,6 +67,7 @@ import {
 - **AV1** **Must:** Always include `AvatarFallback` with one or two initials.
 - **AV2** **Must:** If the name is written beside the avatar, set `alt=""` on `AvatarImage`. If not, set `alt` to the name.
 - **AV3** **Must:** In `AvatarGroup`, show at most five people and put the rest in `AvatarGroupCount`, such as "+4".
+- **AV5** **Must:** Leave the space between the people in `AvatarGroup` as it is, so that nobody covers initials.
 - **AV4** **Must:** Give `AvatarBadge` `role="img"` and an `aria-label`, such as "Online". A dot alone says nothing.
 
 ## Accessibility

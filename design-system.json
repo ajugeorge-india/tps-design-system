@@ -1,7 +1,7 @@
 {
   "name": "TPS",
-  "version": 9,
-  "libraryVersion": "4.24.1-11c8a40c",
+  "version": 10,
+  "libraryVersion": "4.24.1-4895da1f",
   "config": {
     "grid": {
       "gutter": 16,
@@ -22,11 +22,14 @@
       "overview": ""
     },
     "color": {
-      "brand": "#ff299b",
+      "brand": "#0d55fd",
       "neutral": "#b0b0b0",
       "overrides": {
         "dark": {},
-        "light": {}
+        "light": {
+          "card": "#ffffff",
+          "background": "#fdfdfd"
+        }
       },
       "destructive": "#dc2626"
     },
@@ -42,9 +45,9 @@
     },
     "elevation": {
       "dark": {
-        "blur": 52,
+        "blur": 48,
         "color": "#000000",
-        "strength": 30
+        "strength": 18
       },
       "light": {
         "blur": 102,

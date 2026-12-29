@@ -1,7 +1,7 @@
 "use client"
 
 import * as React from "react"
-import { format } from "date-fns"
+import { format, isSameDay } from "date-fns"
 import { CalendarIcon } from "lucide-react"
 import type { DateRange } from "react-day-picker"
 import { cn } from "cn"
@@ -153,7 +153,15 @@ function DateRangePicker({
           startMonth={min}
           endMonth={max}
           disabled={outside(min, max)}
-          onSelect={onValueChange}
+          // With both ends chosen, the next day starts a new range. The calendar itself would
+          // move only the end.
+          onSelect={(range, day) =>
+            onValueChange(
+              value?.from && value.to && !isSameDay(value.from, value.to)
+                ? { from: day, to: day }
+                : range
+            )
+          }
         />
       </DatePanel>
     </Popover>

@@ -2,7 +2,7 @@
 status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
-adviceHash: ff6d0462f230deaa
+adviceHash: 58eeb9af9e1554d4
 sourceHash: 25a5508ff0e4aeec
 ---
 
@@ -30,7 +30,7 @@ It is horizontal by default. Use `vertical` between items in a row.
 
 - Between fields in a form. Use `FieldSeparator`. It can also hold a word, such as "or".
 - Between separate things. Use `card`.
-- Between every item. Use space.
+- Between every item of a list. Use space, or `ItemSeparator` in an `ItemGroup`.
 - In place of space. A line does not add room around the content.
 
 ## States

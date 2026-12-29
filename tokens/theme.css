@@ -4,14 +4,14 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: var(--neutral-1);
+  --background: oklch(0.994 0 0);
   --foreground: var(--neutral-12);
-  --card: var(--neutral-1);
+  --card: oklch(1 0 0);
   --card-foreground: var(--neutral-12);
   --popover: var(--neutral-1);
   --popover-foreground: var(--neutral-12);
   --primary: var(--brand-9);
-  --primary-foreground: oklch(0.145 0 0);
+  --primary-foreground: oklch(0.985 0 0);
   --secondary: var(--neutral-3);
   --secondary-foreground: var(--neutral-12);
   --muted: var(--neutral-3);
@@ -30,7 +30,7 @@
   --sidebar: var(--neutral-2);
   --sidebar-foreground: var(--neutral-12);
   --sidebar-primary: var(--brand-9);
-  --sidebar-primary-foreground: oklch(0.145 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
   --sidebar-accent: var(--neutral-4);
   --sidebar-accent-foreground: var(--neutral-12);
   --sidebar-border: var(--neutral-6);
@@ -46,7 +46,7 @@
   --popover: var(--neutral-2);
   --popover-foreground: var(--neutral-12);
   --primary: var(--brand-9);
-  --primary-foreground: oklch(0.145 0 0);
+  --primary-foreground: oklch(0.985 0 0);
   --secondary: var(--neutral-3);
   --secondary-foreground: var(--neutral-12);
   --muted: var(--neutral-3);
@@ -65,7 +65,7 @@
   --sidebar: var(--neutral-2);
   --sidebar-foreground: var(--neutral-12);
   --sidebar-primary: var(--brand-9);
-  --sidebar-primary-foreground: oklch(0.145 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
   --sidebar-accent: var(--neutral-4);
   --sidebar-accent-foreground: var(--neutral-12);
   --sidebar-border: var(--neutral-6);

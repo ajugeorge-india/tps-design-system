@@ -28,7 +28,10 @@ import {
 type DataTableProps<Row> = {
   /** Add `enableSorting: true` to each column that people can sort. */
   columns: ColumnDef<Row>[]
+  /** Give each record an `id` of its own, or set `getRowId`. */
   data: Row[]
+  /** What tells the records apart when `data` changes. Uses `id` by itself. */
+  getRowId?: (row: Row, index: number) => string
   /** The id of the column to search. Without it, there is no search box. */
   searchColumn?: string
   pageSize?: number
@@ -37,6 +40,8 @@ type DataTableProps<Row> = {
   emptyMessage?: string
 }
 
+const rowId = (row: unknown, index: number) =>
+  String((row as { id?: string | number }).id ?? index)
 const ARIA_SORT = { asc: "ascending", desc: "descending" } as const
 
 function selectionColumn<Row>(): ColumnDef<Row> {
@@ -65,6 +70,7 @@ function selectionColumn<Row>(): ColumnDef<Row> {
 function DataTable<Row>({
   columns,
   data,
+  getRowId = rowId,
   searchColumn,
   pageSize = 10,
   selectable = false,
@@ -82,11 +88,14 @@ function DataTable<Row>({
     defaultColumn: { enableSorting: false },
     initialState: { pagination: { pageIndex: 0, pageSize } },
     state: { rowSelection: selected },
+    getRowId,
+    // An edit keeps people on their page. A search or a new order goes to the first one, below.
+    autoResetPageIndex: false,
     enableRowSelection: selectable,
     onRowSelectionChange: (update) => {
       const next = typeof update === "function" ? update(selected) : update
       setSelected(next)
-      onSelectionChange?.(data.filter((_, index) => next[index]))
+      onSelectionChange?.(data.filter((row, index) => next[getRowId(row, index)]))
     },
     getCoreRowModel: getCoreRowModel(),
     getFilteredRowModel: getFilteredRowModel(),
@@ -97,6 +106,11 @@ function DataTable<Row>({
   const rows = table.getRowModel().rows
   const found = table.getFilteredRowModel().rows.length
   const pages = Math.max(1, table.getPageCount())
+  const page = table.getState().pagination.pageIndex
+  // The last row of the last page can be deleted.
+  React.useLayoutEffect(() => {
+    if (page >= pages) table.setPageIndex(pages - 1)
+  }, [page, pages, table])
 
   return (
     <div data-slot="data-table" className="flex w-full flex-col gap-4">
@@ -107,7 +121,10 @@ function DataTable<Row>({
           placeholder="Search"
           className="max-w-xs"
           value={(search.getFilterValue() as string) ?? ""}
-          onChange={(event) => search.setFilterValue(event.target.value)}
+          onChange={(event) => {
+            search.setFilterValue(event.target.value)
+            table.setPageIndex(0)
+          }}
         />
       )}
       <div className="overflow-hidden rounded-lg border">
@@ -136,7 +153,10 @@ function DataTable<Row>({
                           variant="ghost"
                           size="sm"
                           className="-ml-2.5"
-                          onClick={column.getToggleSortingHandler()}
+                          onClick={(event) => {
+                            column.getToggleSortingHandler()?.(event)
+                            table.setPageIndex(0)
+                          }}
                         >
                           {title}
                           <Icon data-icon="inline-end" aria-hidden="true" />
@@ -184,7 +204,7 @@ function DataTable<Row>({
         </p>
         <div className="flex items-center gap-2">
           <span>
-            Page {table.getState().pagination.pageIndex + 1} of {pages}
+            Page {Math.min(page + 1, pages)} of {pages}
           </span>
           <Button
             variant="outline"

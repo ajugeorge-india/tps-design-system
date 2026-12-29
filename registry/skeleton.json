@@ -9,7 +9,7 @@
     {
       "path": "components/ui/skeleton.tsx",
       "type": "registry:ui",
-      "content": "import { cn } from \"cn\"\n\nfunction Skeleton({ className, ...props }: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"skeleton\"\n      className={cn(\"animate-pulse rounded-md bg-muted\", className)}\n      {...props}\n    />\n  )\n}\n\nexport { Skeleton }\n"
+      "content": "import { cn } from \"cn\"\n\nfunction Skeleton({ className, ...props }: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"skeleton\"\n      className={cn(\"animate-pulse rounded-md bg-muted [&[class*='_size-']]:shrink-0\", className)}\n      {...props}\n    />\n  )\n}\n\nexport { Skeleton }\n"
     }
   ]
 }

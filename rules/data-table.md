@@ -2,8 +2,8 @@
 status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
-adviceHash: 5f225311ca108766
-sourceHash: ed2bf6893a2afec8
+adviceHash: ee71f8737f06d5ff
+sourceHash: 7c2e91020944322f
 ---
 
 # data-table
@@ -58,8 +58,9 @@ None.
 - **DT1** **Must:** Define `columns` outside the component, or in `useMemo`. A new list on every render slows the table down.
 - **DT2** **Must:** Set `enableSorting: true` on each column that people want to sort. Columns do not sort without it.
 - **DT3** **Must:** Set `searchColumn` to the `accessorKey` of the column that people search, usually the name.
-- **DT4** **Must:** Write `emptyMessage` for this table, such as "No customer has that name".
+- **DT4** **Must:** Write `emptyMessage` for a search without results, such as "No customer has that name". When there are no records at all, show `empty` in place of the table.
 - **DT5** **Must:** Read selected rows with `onSelectionChange`, which gives the records themselves.
+- **DT8** **Must:** Give each record an `id` that never changes, or set `getRowId`. The table uses it to keep the page, the selection, and the focus after an edit.
 - **DT6** **Advice:** Put actions for the selected rows above the table, and show them only when something is selected.
 - **DT7** **Advice:** Show 10 to 25 rows on each page with `pageSize`.
 

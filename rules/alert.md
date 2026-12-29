@@ -2,8 +2,8 @@
 status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
-adviceHash: 2b70a3f3af7e26ac
-sourceHash: f7d2853a46358de3
+adviceHash: 404e04bdc5d8fb98
+sourceHash: 7654c72364563580
 ---
 
 # alert
@@ -29,7 +29,7 @@ Use `default` for useful information, and `destructive` when something failed or
 ### When not to use
 
 - For an error in one field. Use `FieldError` from `field`.
-- To say that an action worked. Use `toast`.
+- To say that an action worked. Use `toast`. If the result takes the place of the page, such as after an order, show a heading, a sentence, and a link to the next step.
 - For a question that must be answered. Use `alert-dialog`.
 - For permanent help text. Write it on the page.
 
@@ -69,6 +69,8 @@ import {
 - **AL2** **Must:** Put the alert above the content it is about, not at the bottom of the page.
 - **AL3** **Must:** Use `destructive` only for problems. Do not use it to draw attention to news.
 - **AL4** **Must:** Do not stack more than two alerts. Join the messages into one.
+- **AL6** **Must:** Keep the button in `AlertAction` to one, with two or three words. Put more or longer buttons below the alert.
+- **AL7** **Must:** Take an alert or its count away when its cause is gone, also before the form is sent again.
 - **AL5** **Advice:** Put an icon first, directly inside `Alert`, so that the text lines up beside it.
 
 ## Accessibility

@@ -2,7 +2,7 @@
 status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
-adviceHash: a614ac3421a1ec91
+adviceHash: 5be83bea7cc2107e
 sourceHash: c7efda11f91ebb7b
 ---
 
@@ -31,7 +31,7 @@ of your own.
 
 - While content is loading. Use `skeleton` or `spinner`.
 - When something failed. Use `alert`, and say how to try again.
-- For a small part of a page, such as one card. One sentence is enough.
+- For a small part of a page, such as a card with a few lines. One sentence is enough. In place of a chart or a table, it is right.
 
 ## States
 
