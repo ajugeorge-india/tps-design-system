@@ -42,6 +42,12 @@ type DataTableProps<Row> = {
 
 const rowId = (row: unknown, index: number) =>
   String((row as { id?: string | number }).id ?? index)
+/** Makes "tomas" find "Tomás". */
+const plain = (value: unknown) =>
+  String(value ?? "")
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .toLowerCase()
 const ARIA_SORT = { asc: "ascending", desc: "descending" } as const
 
 function selectionColumn<Row>(): ColumnDef<Row> {
@@ -85,7 +91,10 @@ function DataTable<Row>({
   const table = useReactTable({
     data,
     columns: allColumns,
-    defaultColumn: { enableSorting: false },
+    defaultColumn: {
+      enableSorting: false,
+      filterFn: (row, id, text) => plain(row.getValue(id)).includes(plain(text)),
+    },
     initialState: { pagination: { pageIndex: 0, pageSize } },
     state: { rowSelection: selected },
     getRowId,
@@ -209,6 +218,9 @@ function DataTable<Row>({
           <Button
             variant="outline"
             size="sm"
+            // Keeps the focus when it turns off on the first page.
+            focusableWhenDisabled
+            className="aria-disabled:cursor-default aria-disabled:opacity-50"
             disabled={!table.getCanPreviousPage()}
             onClick={() => table.previousPage()}
           >
@@ -217,6 +229,8 @@ function DataTable<Row>({
           <Button
             variant="outline"
             size="sm"
+            focusableWhenDisabled
+            className="aria-disabled:cursor-default aria-disabled:opacity-50"
             disabled={!table.getCanNextPage()}
             onClick={() => table.nextPage()}
           >

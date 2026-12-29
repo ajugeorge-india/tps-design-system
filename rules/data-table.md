@@ -3,7 +3,7 @@ status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
 adviceHash: ee71f8737f06d5ff
-sourceHash: 7c2e91020944322f
+sourceHash: 8ee42c7ee96ca106
 ---
 
 # data-table

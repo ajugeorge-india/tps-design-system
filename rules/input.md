@@ -1,16 +1,16 @@
 ---
-status: approved
-reviewer: the product owner
-reviewedOn: 2026-12-29
-adviceHash: c863127c75733059
-sourceHash: cde4a853f91ffeec
+status: draft
+reviewer:
+reviewedOn:
+adviceHash:
+sourceHash:
 ---
 
 # input
 
 ## Status
 
-Approved by the product owner on 2026-12-29.
+Draft. The facts are correct. The advice is a suggestion until a person approves it.
 
 ## Summary
 
@@ -76,14 +76,14 @@ None.
 
 ## Rules
 
-- **I1** **Must:** Put it in a `field`. Outside a field, give it an `aria-label` or a `label`.
-- **I2** **Must:** Set the closest `type`, as the Summary shows.
-- **I3** **Must:** For personal details, set `autoComplete`, such as `name`, `email`, or `new-password`.
-- **I4** **Must:** Do not use the placeholder as the label, or for anything people need while typing. It disappears.
-- **I5** **Must:** Do not change its height, border, or colors. Set its width on the element around it.
-- **I6** **Must:** Do not use `readOnly` alone to show a value that cannot be changed, because it looks like a normal input. Show plain text, or say in the help text why it cannot be changed.
-- **I7** **Must:** Check the answer when the person sends the form, not on every key and not when they leave the input. An error that appears on leaving moves the button while it is being pressed, and the press is lost. Once an error shows, let it go away while they type, and move the focus to the first input with an error after sending.
-- **I8** **Must:** Keep passwords hidden at first, with `type="password"`. Show them only when the person presses a button to do so.
+- **I1** **Proposed must:** Put it in a `field`. Outside a field, give it an `aria-label` or a `label`.
+- **I2** **Proposed must:** Set the closest `type`, as the Summary shows.
+- **I3** **Proposed must:** For personal details, set `autoComplete`, such as `name`, `email`, or `new-password`.
+- **I4** **Proposed must:** Do not use the placeholder as the label, or for anything people need while typing. It disappears.
+- **I5** **Proposed must:** Do not change its height, border, or colors. Set its width on the element around it.
+- **I6** **Proposed must:** Do not use `readOnly` alone to show a value that cannot be changed, because it looks like a normal input. Show plain text, or say in the help text why it cannot be changed.
+- **I7** **Proposed must:** Check the answer when the person sends the form, not on every key and not when they leave the input. An error that appears on leaving moves the button while it is being pressed, and the press is lost. Once an error shows, let it go away while they type, but never let a new one appear then. Move the focus to the first input with an error after sending.
+- **I8** **Proposed must:** Keep passwords hidden at first, with `type="password"`. Show them only when the person presses a button to do so.
 - **I9** **Advice:** Give a new password a button that shows and hides it, as in the second example.
 - **I10** **Advice:** Set `noValidate` on the form and show errors with `FieldError`. Otherwise the browser shows its own message in its own style.
 - **I11** **Advice:** Make the width fit the expected answer. A postcode needs less room than an address.
@@ -109,31 +109,36 @@ import { Input } from "@/components/ui/input"
 // Checks the answer when the person sends the form. The error goes away once it is fixed.
 export default function Example() {
   const [email, setEmail] = useState("")
-  const [checked, setChecked] = useState(false)
-  const invalid = checked && !email.includes("@")
+  const [error, setError] = useState("")
+  const isFull = (text: string) => /\S@\S+\.\S/.test(text)
   return (
     <form
       noValidate
       className="flex max-w-sm flex-col items-start gap-4"
       onSubmit={(event) => {
         event.preventDefault()
-        setChecked(true)
-        if (!email.includes("@")) document.getElementById("work-email")?.focus()
+        if (isFull(email)) return
+        setError("Enter a full email address, such as sam@example.com.")
+        document.getElementById("work-email")?.focus()
       }}
     >
-      <Field data-invalid={invalid || undefined}>
+      <Field data-invalid={error ? true : undefined}>
         <FieldLabel htmlFor="work-email">Work email</FieldLabel>
         <Input
           id="work-email"
           type="email"
           autoComplete="email"
           value={email}
-          onChange={(event) => setEmail(event.target.value)}
-          aria-invalid={invalid || undefined}
-          aria-describedby={invalid ? "work-email-help work-email-error" : "work-email-help"}
+          onChange={(event) => {
+            setEmail(event.target.value)
+            // Only sending shows an error. Typing can only take it away.
+            if (isFull(event.target.value)) setError("")
+          }}
+          aria-invalid={error ? true : undefined}
+          aria-describedby={error ? "work-email-help work-email-error" : "work-email-help"}
         />
         <FieldDescription id="work-email-help">We send the invoice here.</FieldDescription>
-        {invalid && <FieldError id="work-email-error">Enter a full email address, such as sam@example.com.</FieldError>}
+        {error && <FieldError id="work-email-error">{error}</FieldError>}
       </Field>
       <Button type="submit">Save email</Button>
     </form>

@@ -1,16 +1,16 @@
 ---
-status: approved
-reviewer: the product owner
-reviewedOn: 2026-12-29
-adviceHash: 5ae1f51f86aaf8de
-sourceHash: 6c0f12475e41b215
+status: draft
+reviewer:
+reviewedOn:
+adviceHash:
+sourceHash:
 ---
 
 # radio-group
 
 ## Status
 
-Approved by the product owner on 2026-12-29.
+Draft. The facts are correct. The advice is a suggestion until a person approves it.
 
 ## Summary
 
@@ -55,12 +55,13 @@ None.
 
 ## Rules
 
-- **RG1** **Must:** Put each `RadioGroupItem` in a `Field` with `orientation="horizontal"`, with a `FieldLabel` after it.
-- **RG2** **Must:** Name the question with `FieldSet` and `FieldLegend`, and repeat it in `aria-label` on `RadioGroup`.
-- **RG3** **Must:** Read the choice with `onValueChange`. There is no `onChange` with an event.
-- **RG4** **Must:** If people may choose nothing, add an option for it, such as "No preference". A choice cannot be taken back.
-- **RG6** **Must:** To show an error, set `data-invalid` on `FieldSet`, give `FieldError` an `id`, and set `aria-describedby` on `RadioGroup` to that `id`.
-- **RG7** **Must:** If a choice is saved at once, set `readOnly` on `RadioGroup` while it is being saved, and go back to the saved choice if that fails. Say "Saved" in the text below `FieldLegend`, so that the page does not move.
+- **RG1** **Proposed must:** Put each `RadioGroupItem` in a `Field` with `orientation="horizontal"`, with a `FieldLabel` after it.
+- **RG2** **Proposed must:** Name the question with `FieldSet` and `FieldLegend`, and repeat it in `aria-label` on `RadioGroup`.
+- **RG3** **Proposed must:** Read the choice with `onValueChange`. There is no `onChange` with an event.
+- **RG4** **Proposed must:** If people may choose nothing, add an option for it, such as "No preference". A choice cannot be taken back.
+- **RG6** **Proposed must:** To show an error, set `data-invalid` on `FieldSet`, give `FieldError` an `id`, and set `aria-describedby` on `RadioGroup` to that `id`.
+- **RG7** **Proposed must:** If a choice is saved at once, set `readOnly` on `RadioGroup` while it is being saved, and go back to the saved choice if that fails. Say "Saved" in a `FieldDescription` below `FieldLegend` that is always there, so that the page does not move, and join it as F3 in `field` says.
+- **RG8** **Proposed must:** If the options have help text, set `className="gap-4"` on `RadioGroup`. If they have none, leave the gap as it is.
 - **RG5** **Advice:** Preselect the option that is right for most people, and put it first.
 
 ## Accessibility

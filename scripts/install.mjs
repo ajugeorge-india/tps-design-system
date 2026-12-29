@@ -6,7 +6,7 @@
 // Exit codes: 0 done, 1 refused or failed. Nothing is changed before the last question.
 import { execFileSync } from "node:child_process"
 import { createHash } from "node:crypto"
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs"
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync, readdirSync } from "node:fs"
 import { tmpdir } from "node:os"
 import { dirname, join, relative, resolve } from "node:path"
 import { createInterface } from "node:readline"
@@ -360,6 +360,11 @@ async function main() {
     const [head] = read("rules/index.md").split(/^\| \[/m)
     write("rules/index.md", `${head}${rows.join("\n")}\n`)
 
+    step = "the layouts were copied"
+    rmSync(join(product.root, FOLDER, "layouts"), { recursive: true, force: true })
+    const layouts = existsSync(join(HERE, "layouts")) ? readdirSync(join(HERE, "layouts")) : []
+    for (const file of layouts) write(`layouts/${file}`, read(`layouts/${file}`).replaceAll("@/components/ui/", `${product.aliases.ui}/`).replaceAll("@/layouts/", `@/${posix(relative(join(product.ui, "../.."), join(product.root, FOLDER, "layouts")))}/`))
+
     step = "the tokens and the check were copied"
     write("components.json", json({ importPath: product.aliases.ui, folder: posix(relative(join(product.root, FOLDER), product.ui)), components }))
     write("tokens.css", tokensCss(list.tokens, declined))
@@ -367,10 +372,11 @@ async function main() {
     if (declined.has("typography")) rmSync(join(product.root, FOLDER, "fonts.css"), { force: true })
     else write("fonts.css", read("tokens/fonts.css"))
     write("check.mjs", read("scripts/check.mjs"))
+    write("checker.mjs", read("scripts/checker.mjs"))
     connectCss(product, declined)
 
     step = "the instructions for AI tools were added"
-    const lines = read("templates/AGENTS.section.md").replace(/\{\{(\w+)\}\}/g, (_, key) => ({ name: system.name, version: String(system.version), overview: overview ? `\nWhat the product is about, in the words of its team:\n\n> ${extract}\n` : "" })[key])
+    const lines = read("templates/AGENTS.section.md").replace(/\{\{(\w+)\}\}/g, (_, key) => ({ name: system.name, version: String(system.version), layouts: layouts.length ? `\n${read("templates/layouts.md").trim().replaceAll("`layouts/", "`design-system/layouts/").replaceAll("`layouts`", "`design-system/layouts`").replaceAll("`screens/`", "the product's own folder")}\n` : "", overview: overview ? `\nWhat the product is about, in the words of its team:\n\n> ${extract}\n` : "" })[key])
     // Says nothing about a grid that the product does not have.
     connectAgents(product, declined.has("grid") ? lines.replace(/^- .*`layout-grid`.*\n/m, "") : lines)
     if (workflow) {

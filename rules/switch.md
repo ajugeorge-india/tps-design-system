@@ -1,16 +1,16 @@
 ---
-status: approved
-reviewer: the product owner
-reviewedOn: 2026-12-29
-adviceHash: bc20a968e546e604
-sourceHash: 143d89157486321d
+status: draft
+reviewer:
+reviewedOn:
+adviceHash:
+sourceHash:
 ---
 
 # switch
 
 ## Status
 
-Approved by the product owner on 2026-12-29.
+Draft. The facts are correct. The advice is a suggestion until a person approves it.
 
 ## Summary
 
@@ -27,7 +27,7 @@ Use `default` size. Use `sm` in long lists of settings.
 
 ### When to use
 
-- A setting that takes effect at once, such as dark mode, email alerts, or a public profile.
+- A setting that takes effect at once, such as dark mode or email alerts.
 - Turning a feature or a connection to another service on or off.
 - Any choice with two states, on and off, where the name of the setting makes both clear.
 
@@ -70,12 +70,12 @@ import { Switch } from "@/components/ui/switch"
 
 ## Rules
 
-- **W1** **Must:** Put it in a `Field` with `orientation="horizontal"`, with a `FieldLabel` whose `htmlFor` matches its `id`.
-- **W2** **Must:** Name the setting in the label, such as "Email alerts". Do not write "Enable", and do not change the label when the switch changes.
-- **W3** **Must:** Apply and save the change at once. Never make a switch wait for a Save button or a form. If a form on the same page has a Save button, keep the switch outside that form.
-- **W4** **Must:** Show that the change was saved, such as "Saved" beside the switch. If saving fails, move the switch back and show an error.
-- **W5** **Must:** For a change with serious results, such as making private files public, ask with a `dialog` before the switch moves.
-- **W6** **Must:** When a switch is disabled, say why in its description.
+- **W1** **Proposed must:** Put it in a `Field` with `orientation="horizontal"`, with a `FieldLabel` whose `htmlFor` matches its `id`.
+- **W2** **Proposed must:** Name the setting in the label, such as "Email alerts". Do not write "Enable", and do not change the label when the switch changes.
+- **W3** **Proposed must:** Apply and save the change at once. Never make a switch wait for a Save button or a form. If a form on the same page has a Save button, keep the switch outside that form.
+- **W4** **Proposed must:** Show that the change was saved, such as "Saved" beside the switch. If saving fails, move the switch back and show an error.
+- **W5** **Proposed must:** For a change with serious results, such as making a profile or files public, ask with a `dialog` before the switch moves.
+- **W6** **Proposed must:** When a switch is disabled, say why in its description.
 - **W7** **Advice:** Say in the description what happens when it is on.
 - **W8** **Advice:** Use the default size. Keep `sm` for long lists.
 

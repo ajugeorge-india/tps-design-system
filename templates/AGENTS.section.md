@@ -2,7 +2,7 @@
 
 This product uses the design system "{{name}}", version {{version}}. It is built on shadcn/ui (Base
 UI version) and Tailwind CSS 4. Build screens from its components and tokens.
-{{overview}}
+{{overview}}{{layouts}}
 Before you write or change a screen:
 
 1. Read `design-system/rules/index.md`. It lists every component.
@@ -22,6 +22,8 @@ Rules that always apply:
   for these.
 - Use the `layout-grid` class for the columns of a page, also for a row of cards.
 - When saving or loading fails, say so in `alert` or `FieldError`, never in the same gray text as good news.
+- When a button removes itself, or the thing that it is in, move the focus to something that stays,
+  such as the heading above it.
 - Use icons from `lucide-react`.
 - Underline links in running text, and leave their color as it is.
 - Use one `h1` on a page, and do not skip heading levels.

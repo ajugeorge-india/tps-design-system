@@ -140,7 +140,7 @@ function DateRangePicker({
 }: DateRangePickerProps) {
   const text =
     value?.from &&
-    [value.from, value.to].flatMap((d) => (d ? [showDate(d)] : [])).join(" – ")
+    [...new Set([value.from, value.to ?? value.from].map(showDate))].join(" – ")
   return (
     <Popover>
       <DateTrigger text={text} placeholder={placeholder} {...props} />

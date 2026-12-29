@@ -185,13 +185,14 @@ function CarouselPrevious({
       variant={variant}
       size={size}
       className={cn(
-        "absolute touch-manipulation rounded-full",
+        "absolute touch-manipulation rounded-full aria-disabled:cursor-default aria-disabled:opacity-50",
         orientation === "horizontal"
           ? "inset-y-0 -left-12 my-auto"
           : "-top-12 left-1/2 -translate-x-1/2 rotate-90",
         className
       )}
       disabled={!canScrollPrev}
+      focusableWhenDisabled
       onClick={scrollPrev}
       {...props}
     >
@@ -215,13 +216,14 @@ function CarouselNext({
       variant={variant}
       size={size}
       className={cn(
-        "absolute touch-manipulation rounded-full",
+        "absolute touch-manipulation rounded-full aria-disabled:cursor-default aria-disabled:opacity-50",
         orientation === "horizontal"
           ? "inset-y-0 -right-12 my-auto"
           : "-bottom-12 left-1/2 -translate-x-1/2 rotate-90",
         className
       )}
       disabled={!canScrollNext}
+      focusableWhenDisabled
       onClick={scrollNext}
       {...props}
     >

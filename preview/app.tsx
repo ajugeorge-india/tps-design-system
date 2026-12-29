@@ -3,19 +3,28 @@ import { Button } from "@/components/ui/button"
 import { Separator } from "@/components/ui/separator"
 
 type Page = { default: ComponentType }
+// A file without a default export is a part of a screen, such as the app shell.
 const pages = (files: Record<string, unknown>) =>
-  Object.entries(files as Record<string, Page>).map(([path, page]) => ({
-    name: path.split("/").pop()!.replace(".tsx", ""),
-    Page: page.default,
-  }))
+  Object.entries(files as Record<string, Partial<Page>>).flatMap(([path, page]) =>
+    page.default ? [{ name: path.split("/").pop()!.replace(".tsx", ""), Page: page.default }] : []
+  )
 const demos = pages(import.meta.glob("./demos/*.tsx", { eager: true }))
 const screens = pages(import.meta.glob("../screens/*.tsx", { eager: true }))
+// A layout has a name of its own, and no default export.
+const layouts = Object.entries(
+  import.meta.glob("../layouts/*.tsx", { eager: true }) as Record<string, Record<string, ComponentType>>
+).map(([path, file]) => ({
+  name: path.split("/").pop()!.replace(".tsx", ""),
+  Page: Object.values(file)[0],
+}))
 
-// Shows every component, or one screen when the address ends with ?screen=name.
+// Shows every component. An address that ends with ?screen=name or ?layout=name shows only that.
 export function App() {
   const [dark, setDark] = useState(() => new URLSearchParams(location.search).has("dark"))
-  const wanted = new URLSearchParams(location.search).get("screen")
-  const screen = screens.find((s) => s.name === wanted)
+  const wanted = new URLSearchParams(location.search)
+  const screen =
+    screens.find((s) => s.name === wanted.get("screen")) ??
+    layouts.find((l) => l.name === wanted.get("layout"))
 
   // Dialogs and select lists are drawn outside this element, so dark mode goes on <html>.
   useEffect(() => {
@@ -38,6 +47,15 @@ export function App() {
             {screens.map((s) => (
               <a key={s.name} href={`?screen=${s.name}`} className="underline">
                 {s.name}
+              </a>
+            ))}
+          </nav>
+        )}
+        {layouts.length > 0 && (
+          <nav aria-label="Layouts" className="flex flex-wrap gap-4 text-sm">
+            {layouts.map((l) => (
+              <a key={l.name} href={`?layout=${l.name}`} className="underline">
+                {l.name}
               </a>
             ))}
           </nav>

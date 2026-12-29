@@ -1,16 +1,16 @@
 ---
-status: approved
-reviewer: the product owner
-reviewedOn: 2026-12-29
-adviceHash: 680cd609d7d69944
-sourceHash: 2912aad29e94ab9a
+status: draft
+reviewer:
+reviewedOn:
+adviceHash:
+sourceHash:
 ---
 
 # field
 
 ## Status
 
-Approved by the product owner on 2026-12-29.
+Draft. The facts are correct. The advice is a suggestion until a person approves it.
 
 ## Summary
 
@@ -75,16 +75,16 @@ import {
 
 ## Rules
 
-- **F1** **Must:** Put every form control in a `Field` with a `FieldLabel`. Set `htmlFor` on the label to the `id` of the control.
-- **F2** **Must:** To show an error, set `data-invalid` on `Field` and `aria-invalid` on the control, and add `FieldError` with an `id`. Set `aria-describedby` on the control to that `id`.
-- **F3** **Must:** Put help text in `FieldDescription` with an `id`, and point `aria-describedby` on the control to it.
-- **F4** **Must:** Stack fields in a `FieldGroup`. Do not add margins or gaps between fields yourself. For fields side by side, use another `FieldGroup` with `className="grid sm:grid-cols-2"`, which keeps the same gap.
-- **F5** **Must:** Group related fields with `FieldSet`, and name the group with `FieldLegend`. If a card title already names it, leave out `FieldLegend`, give the heading in `CardTitle` an `id`, and set `aria-labelledby` on `FieldSet` to that `id`.
-- **F10** **Must:** When a radio button or checkbox has help text, put its `FieldLabel` and `FieldDescription` in `FieldContent`, after the control. Otherwise the control sits beside the middle of the text.
-- **F11** **Must:** Put a link, such as to the terms, in `FieldDescription`, not in the label. A label with a link inside gets holes in its text.
-- **F6** **Must:** For a `switch`, use `orientation="horizontal"`, with the label and description inside `FieldContent`, before the switch.
+- **F1** **Proposed must:** Put every form control in a `Field` with a `FieldLabel`. Set `htmlFor` on the label to the `id` of the control.
+- **F2** **Proposed must:** To show an error, set `data-invalid` on `Field` and `aria-invalid` on the control, and add `FieldError` with an `id`. Set `aria-describedby` on the control to that `id`.
+- **F3** **Proposed must:** Put help text in `FieldDescription` with an `id`, and point `aria-describedby` on the control to it, also on a `RadioGroup`.
+- **F4** **Proposed must:** Stack fields in a `FieldGroup`. Do not add margins or gaps between fields in a `FieldGroup` yourself. For fields side by side, use another `FieldGroup` with `className="grid sm:grid-cols-2"`, which keeps the same gap.
+- **F5** **Proposed must:** Group related fields with `FieldSet`, and name the group with `FieldLegend`. If a card title already names it, leave out `FieldLegend`, give the heading in `CardTitle` an `id`, and set `aria-labelledby` on `FieldSet` to that `id`.
+- **F10** **Proposed must:** When a radio button or checkbox has help text, put its `FieldLabel` and `FieldDescription` in `FieldContent`, after the control. Otherwise the control sits beside the middle of the text.
+- **F11** **Proposed must:** Put a link, such as to the terms, in `FieldDescription`, not in the label. A label with a link inside gets holes in its text.
+- **F6** **Proposed must:** For a `switch`, use `orientation="horizontal"`, with the label and description inside `FieldContent`, before the switch.
 - **F7** **Advice:** Say in the error how to fix it. Write "Enter a full email address", not "Invalid email".
-- **F8** **Must:** Show an error after the person sends the form, not while they type or when they leave the field.
+- **F8** **Proposed must:** Show an error after the person sends the form, not while they type or when they leave the field.
 - **F9** **Advice:** Ask only for what is needed. Mark fields that can be left empty with "(optional)" in the label, not the others with a star.
 
 ## Accessibility

@@ -1021,7 +1021,7 @@
         "--border-width"
       ],
       "variables": [],
-      "advice": "approved"
+      "advice": "draft"
     },
     "direction": {
       "purpose": "Tells the components whether the page reads from left to right or from right to left.",
@@ -1250,7 +1250,7 @@
         "--border-width"
       ],
       "variables": [],
-      "advice": "approved"
+      "advice": "draft"
     },
     "hover-card": {
       "purpose": "Shows a small preview when someone points at a link or moves focus to it.",
@@ -1296,7 +1296,7 @@
         "--border-width"
       ],
       "variables": [],
-      "advice": "approved"
+      "advice": "draft"
     },
     "input-group": {
       "purpose": "Adds text, icons, or buttons to an input, inside the same box.",
@@ -1906,7 +1906,7 @@
         "--border-width"
       ],
       "variables": [],
-      "advice": "approved"
+      "advice": "draft"
     },
     "resizable": {
       "purpose": "Splits a space into panels that people can make larger or smaller by dragging the line between them.",
@@ -2288,7 +2288,7 @@
         "--border-width"
       ],
       "variables": [],
-      "advice": "approved"
+      "advice": "draft"
     },
     "table": {
       "purpose": "Shows rows and columns of data that people read and compare.",

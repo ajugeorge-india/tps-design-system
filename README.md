@@ -1,6 +1,6 @@
 # TPS
 
-Version 10 of a design system built on [shadcn/ui](https://ui.shadcn.com), Base UI version,
+Version 11 of a design system built on [shadcn/ui](https://ui.shadcn.com), Base UI version,
 Nova style. It was made with the Design System Generator, so change it there and not here.
 
 | Foundation | Value |
@@ -43,6 +43,7 @@ Claude Code, Codex, and GitHub Copilot read `AGENTS.md` by themselves. They find
 | Folder | Contents |
 |---|---|
 | `components/ui` | The 66 components |
+| `layouts` | The app shell and page templates, and what each is for |
 | `rules` | When and how to use each component |
 | `tokens` | Colors, type, spacing, corners, borders, grid, and shadows |
 | `screens` | Screens built with the design system |

@@ -163,6 +163,16 @@ function Sidebar({
   collapsible?: "offcanvas" | "icon" | "none"
 }) {
   const { isMobile, state, openMobile, setOpenMobile } = useSidebar()
+  const container = React.useRef<HTMLDivElement>(null)
+  const isHidden = state === "collapsed" && collapsible === "offcanvas"
+
+  // The shortcut can hide the sidebar while the focus is in it.
+  React.useLayoutEffect(() => {
+    if (isHidden && container.current?.contains(document.activeElement))
+      document
+        .querySelector<HTMLElement>('[data-sidebar="trigger"]')
+        ?.focus()
+  }, [isHidden])
 
   if (collapsible === "none") {
     return (
@@ -227,6 +237,8 @@ function Sidebar({
         )}
       />
       <div
+        ref={container}
+        inert={isHidden}
         data-slot="sidebar-container"
         data-side={side}
         className={cn(
