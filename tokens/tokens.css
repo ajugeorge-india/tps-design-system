@@ -1,0 +1,106 @@
+/* Generated from design-system.json. Do not edit by hand. */
+:root {
+  --brand-1: oklch(0.993 0.0043 343.7);
+  --brand-2: oklch(0.982 0.0111 343.7);
+  --brand-3: oklch(0.955 0.0284 343.7);
+  --brand-4: oklch(0.93 0.0453 343.7);
+  --brand-5: oklch(0.905 0.0629 343.7);
+  --brand-6: oklch(0.875 0.0853 343.7);
+  --brand-7: oklch(0.83 0.1215 343.7);
+  --brand-8: oklch(0.76 0.1672 343.7);
+  --brand-9: oklch(0.5296 0.223 343.7);
+  --brand-10: oklch(0.4796 0.205 343.7);
+  --brand-11: oklch(0.5 0.2118 343.7);
+  --brand-12: oklch(0.25 0.1069 343.7);
+  --neutral-1: oklch(0.993 0.0004 285.94);
+  --neutral-2: oklch(0.982 0.0008 285.94);
+  --neutral-3: oklch(0.955 0.0019 285.94);
+  --neutral-4: oklch(0.93 0.0033 285.94);
+  --neutral-5: oklch(0.905 0.0047 285.94);
+  --neutral-6: oklch(0.875 0.0061 285.94);
+  --neutral-7: oklch(0.83 0.0077 285.94);
+  --neutral-8: oklch(0.76 0.0104 285.94);
+  --neutral-9: oklch(0.62 0.0138 285.94);
+  --neutral-10: oklch(0.57 0.0138 285.94);
+  --neutral-11: oklch(0.5 0.0131 285.94);
+  --neutral-12: oklch(0.25 0.0069 285.94);
+  --destructive-1: oklch(0.993 0.0034 27.33);
+  --destructive-2: oklch(0.982 0.0087 27.33);
+  --destructive-3: oklch(0.955 0.0223 27.33);
+  --destructive-4: oklch(0.93 0.0355 27.33);
+  --destructive-5: oklch(0.905 0.0492 27.33);
+  --destructive-6: oklch(0.875 0.0665 27.33);
+  --destructive-7: oklch(0.83 0.0945 27.33);
+  --destructive-8: oklch(0.76 0.1432 27.33);
+  --destructive-9: oklch(0.5771 0.2152 27.33);
+  --destructive-10: oklch(0.5271 0.215 27.33);
+  --destructive-11: oklch(0.5 0.2039 27.33);
+  --destructive-12: oklch(0.25 0.102 27.33);
+  --border-width: 1px;
+  --grid-columns: 12;
+  --grid-gutter: 1rem;
+  --grid-margin: 1rem;
+  --elevation-2xs: 0 1px 0px 0px oklch(0 0 0 / 0.05);
+  --elevation-xs: 0 1px 2.04px 0px oklch(0 0 0 / 0.05);
+  --elevation-sm: 0 1px 3.06px 0px oklch(0 0 0 / 0.1);
+  --elevation-md: 0 4px 6.12px -1px oklch(0 0 0 / 0.1);
+  --elevation-lg: 0 10px 15.3px -3px oklch(0 0 0 / 0.1);
+  --elevation-xl: 0 20px 25.5px -5px oklch(0 0 0 / 0.1);
+  --elevation-2xl: 0 25px 51px -12px oklch(0 0 0 / 0.25);
+}
+
+.dark {
+  --brand-1: oklch(0.165 0.0268 343.7);
+  --brand-2: oklch(0.195 0.0357 343.7);
+  --brand-3: oklch(0.235 0.0624 343.7);
+  --brand-4: oklch(0.265 0.0847 343.7);
+  --brand-5: oklch(0.295 0.1026 343.7);
+  --brand-6: oklch(0.335 0.1204 343.7);
+  --brand-7: oklch(0.39 0.1427 343.7);
+  --brand-8: oklch(0.48 0.1784 343.7);
+  --brand-9: oklch(0.5296 0.223 343.7);
+  --brand-10: oklch(0.4796 0.205 343.7);
+  --brand-11: oklch(0.77 0.1672 343.7);
+  --brand-12: oklch(0.94 0.0385 343.7);
+  --neutral-1: oklch(0.165 0.0017 285.94);
+  --neutral-2: oklch(0.195 0.0022 285.94);
+  --neutral-3: oklch(0.235 0.0039 285.94);
+  --neutral-4: oklch(0.265 0.0052 285.94);
+  --neutral-5: oklch(0.295 0.0064 285.94);
+  --neutral-6: oklch(0.335 0.0075 285.94);
+  --neutral-7: oklch(0.39 0.0088 285.94);
+  --neutral-8: oklch(0.48 0.011 285.94);
+  --neutral-9: oklch(0.58 0.0138 285.94);
+  --neutral-10: oklch(0.63 0.0138 285.94);
+  --neutral-11: oklch(0.77 0.0104 285.94);
+  --neutral-12: oklch(0.94 0.0035 285.94);
+  --destructive-1: oklch(0.165 0.0258 27.33);
+  --destructive-2: oklch(0.195 0.0344 27.33);
+  --destructive-3: oklch(0.235 0.0602 27.33);
+  --destructive-4: oklch(0.265 0.0818 27.33);
+  --destructive-5: oklch(0.295 0.099 27.33);
+  --destructive-6: oklch(0.335 0.1162 27.33);
+  --destructive-7: oklch(0.39 0.1377 27.33);
+  --destructive-8: oklch(0.48 0.1721 27.33);
+  --destructive-9: oklch(0.5771 0.2152 27.33);
+  --destructive-10: oklch(0.5271 0.215 27.33);
+  --destructive-11: oklch(0.77 0.1358 27.33);
+  --destructive-12: oklch(0.94 0.0302 27.33);
+  --elevation-2xs: 0 1px 0px 0px oklch(0 0 0 / 0.15);
+  --elevation-xs: 0 1px 1.04px 0px oklch(0 0 0 / 0.15);
+  --elevation-sm: 0 1px 1.56px 0px oklch(0 0 0 / 0.3);
+  --elevation-md: 0 4px 3.12px -1px oklch(0 0 0 / 0.3);
+  --elevation-lg: 0 10px 7.8px -3px oklch(0 0 0 / 0.3);
+  --elevation-xl: 0 20px 13px -5px oklch(0 0 0 / 0.3);
+  --elevation-2xl: 0 25px 26px -12px oklch(0 0 0 / 0.75);
+}
+
+@utility layout-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--grid-gutter);
+  padding-inline: var(--grid-margin);
+  @variant md {
+    grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+  }
+}

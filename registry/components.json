@@ -1,0 +1,2655 @@
+{
+  "importPath": "@/components/ui",
+  "folder": "../components/ui",
+  "components": {
+    "accordion": {
+      "purpose": "Shows a stack of headings that each open and close a section of text.",
+      "exports": [
+        "Accordion",
+        "AccordionItem",
+        "AccordionTrigger",
+        "AccordionContent"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--muted-foreground",
+        "--ring",
+        "--radius-lg",
+        "--text-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "alert": {
+      "purpose": "Shows a message in the page that needs attention.",
+      "exports": [
+        "Alert",
+        "AlertTitle",
+        "AlertDescription",
+        "AlertAction"
+      ],
+      "options": {
+        "Alert": {
+          "variant": [
+            "default",
+            "destructive"
+          ]
+        }
+      },
+      "defaults": {
+        "Alert": {
+          "variant": "default"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--card",
+        "--card-foreground",
+        "--muted-foreground",
+        "--destructive",
+        "--radius-lg",
+        "--text-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "alert-dialog": {
+      "purpose": "Asks a question that must be answered before the person can go on.",
+      "exports": [
+        "AlertDialog",
+        "AlertDialogAction",
+        "AlertDialogCancel",
+        "AlertDialogContent",
+        "AlertDialogDescription",
+        "AlertDialogFooter",
+        "AlertDialogHeader",
+        "AlertDialogMedia",
+        "AlertDialogOverlay",
+        "AlertDialogPortal",
+        "AlertDialogTitle",
+        "AlertDialogTrigger"
+      ],
+      "options": {
+        "AlertDialogContent": {
+          "size": [
+            "default",
+            "sm"
+          ]
+        }
+      },
+      "defaults": {
+        "AlertDialogContent": {
+          "size": "default"
+        }
+      },
+      "inherits": {
+        "AlertDialogAction": {
+          "from": "Button",
+          "options": [
+            "variant",
+            "size"
+          ]
+        },
+        "AlertDialogCancel": {
+          "from": "Button",
+          "options": [
+            "variant",
+            "size"
+          ]
+        }
+      },
+      "needs": [
+        "button"
+      ],
+      "tokens": [
+        "--foreground",
+        "--popover",
+        "--popover-foreground",
+        "--muted",
+        "--muted-foreground",
+        "--radius-md",
+        "--radius-xl",
+        "--font-heading",
+        "--text-sm",
+        "--text-base",
+        "--shadow-lg",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "aspect-ratio": {
+      "purpose": "Keeps an image, video, or map at a fixed shape, such as 16 to 9.",
+      "exports": [
+        "AspectRatio"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [],
+      "variables": [
+        "--ratio"
+      ],
+      "advice": "draft"
+    },
+    "attachment": {
+      "purpose": "Shows a file or image that belongs to a message or form, with its name, details, and upload state.",
+      "exports": [
+        "Attachment",
+        "AttachmentGroup",
+        "AttachmentMedia",
+        "AttachmentContent",
+        "AttachmentTitle",
+        "AttachmentDescription",
+        "AttachmentActions",
+        "AttachmentAction",
+        "AttachmentTrigger"
+      ],
+      "options": {
+        "Attachment": {
+          "size": [
+            "default",
+            "sm",
+            "xs"
+          ],
+          "orientation": [
+            "horizontal",
+            "vertical"
+          ],
+          "state": [
+            "idle",
+            "uploading",
+            "processing",
+            "error",
+            "done"
+          ]
+        },
+        "AttachmentMedia": {
+          "variant": [
+            "icon",
+            "image"
+          ]
+        }
+      },
+      "defaults": {
+        "Attachment": {
+          "state": "done",
+          "size": "default",
+          "orientation": "horizontal"
+        },
+        "AttachmentMedia": {
+          "variant": "icon"
+        }
+      },
+      "inherits": {
+        "AttachmentAction": {
+          "from": "Button",
+          "options": [
+            "variant",
+            "size"
+          ]
+        }
+      },
+      "needs": [
+        "button"
+      ],
+      "tokens": [
+        "--foreground",
+        "--card",
+        "--card-foreground",
+        "--muted",
+        "--muted-foreground",
+        "--destructive",
+        "--ring",
+        "--radius-md",
+        "--radius-lg",
+        "--radius-xl",
+        "--text-xs",
+        "--text-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "avatar": {
+      "purpose": "Shows a person's picture, or their initials when there is none.",
+      "exports": [
+        "Avatar",
+        "AvatarImage",
+        "AvatarFallback",
+        "AvatarGroup",
+        "AvatarGroupCount",
+        "AvatarBadge"
+      ],
+      "options": {
+        "Avatar": {
+          "size": [
+            "default",
+            "sm",
+            "lg"
+          ]
+        }
+      },
+      "defaults": {
+        "Avatar": {
+          "size": "default"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--background",
+        "--primary",
+        "--primary-foreground",
+        "--muted",
+        "--muted-foreground",
+        "--border",
+        "--text-xs",
+        "--text-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "badge": {
+      "purpose": "Shows a short label for a status, count, or category.",
+      "exports": [
+        "Badge",
+        "badgeVariants"
+      ],
+      "options": {
+        "Badge": {
+          "variant": [
+            "default",
+            "secondary",
+            "destructive",
+            "outline",
+            "ghost",
+            "link"
+          ]
+        },
+        "badgeVariants": {
+          "variant": [
+            "default",
+            "secondary",
+            "destructive",
+            "outline",
+            "ghost",
+            "link"
+          ]
+        }
+      },
+      "defaults": {
+        "Badge": {
+          "variant": "default"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--primary",
+        "--primary-foreground",
+        "--secondary",
+        "--secondary-foreground",
+        "--muted",
+        "--muted-foreground",
+        "--destructive",
+        "--border",
+        "--ring",
+        "--brand-11",
+        "--radius-4xl",
+        "--text-xs",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "breadcrumb": {
+      "purpose": "Shows the path from the top of the product to the current page.",
+      "exports": [
+        "Breadcrumb",
+        "BreadcrumbList",
+        "BreadcrumbItem",
+        "BreadcrumbLink",
+        "BreadcrumbPage",
+        "BreadcrumbSeparator",
+        "BreadcrumbEllipsis"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--muted-foreground",
+        "--text-sm"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "bubble": {
+      "purpose": "Holds the text of one message in a conversation.",
+      "exports": [
+        "BubbleGroup",
+        "Bubble",
+        "BubbleContent",
+        "BubbleReactions"
+      ],
+      "options": {
+        "Bubble": {
+          "variant": [
+            "default",
+            "secondary",
+            "muted",
+            "tinted",
+            "outline",
+            "ghost",
+            "destructive"
+          ],
+          "align": [
+            "start",
+            "end"
+          ]
+        },
+        "BubbleReactions": {
+          "align": [
+            "start",
+            "end"
+          ],
+          "side": [
+            "top",
+            "bottom"
+          ]
+        }
+      },
+      "defaults": {
+        "Bubble": {
+          "variant": "default",
+          "align": "start"
+        },
+        "BubbleReactions": {
+          "side": "bottom",
+          "align": "end"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--background",
+        "--foreground",
+        "--card",
+        "--primary",
+        "--primary-foreground",
+        "--secondary",
+        "--secondary-foreground",
+        "--muted",
+        "--destructive",
+        "--border",
+        "--input",
+        "--ring",
+        "--radius-xl",
+        "--text-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "button": {
+      "purpose": "Starts an action on the current page.",
+      "exports": [
+        "Button",
+        "buttonVariants"
+      ],
+      "options": {
+        "Button": {
+          "variant": [
+            "default",
+            "outline",
+            "secondary",
+            "ghost",
+            "destructive",
+            "link"
+          ],
+          "size": [
+            "default",
+            "xs",
+            "sm",
+            "lg",
+            "icon",
+            "icon-xs",
+            "icon-sm",
+            "icon-lg"
+          ]
+        },
+        "buttonVariants": {
+          "variant": [
+            "default",
+            "outline",
+            "secondary",
+            "ghost",
+            "destructive",
+            "link"
+          ],
+          "size": [
+            "default",
+            "xs",
+            "sm",
+            "lg",
+            "icon",
+            "icon-xs",
+            "icon-sm",
+            "icon-lg"
+          ]
+        }
+      },
+      "defaults": {
+        "Button": {
+          "variant": "default",
+          "size": "default"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--background",
+        "--foreground",
+        "--primary",
+        "--primary-foreground",
+        "--secondary",
+        "--secondary-foreground",
+        "--muted",
+        "--destructive",
+        "--border",
+        "--input",
+        "--ring",
+        "--brand-11",
+        "--radius-md",
+        "--radius-lg",
+        "--text-xs",
+        "--text-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "button-group": {
+      "purpose": "Joins related buttons or inputs into one control.",
+      "exports": [
+        "ButtonGroup",
+        "ButtonGroupSeparator",
+        "ButtonGroupText",
+        "buttonGroupVariants"
+      ],
+      "options": {
+        "ButtonGroup": {
+          "orientation": [
+            "horizontal",
+            "vertical"
+          ]
+        },
+        "buttonGroupVariants": {
+          "orientation": [
+            "horizontal",
+            "vertical"
+          ]
+        }
+      },
+      "defaults": {
+        "ButtonGroup": {
+          "orientation": "horizontal"
+        }
+      },
+      "inherits": {
+        "ButtonGroupSeparator": {
+          "from": "Separator",
+          "options": [
+            "orientation"
+          ]
+        }
+      },
+      "needs": [
+        "separator"
+      ],
+      "tokens": [
+        "--muted",
+        "--input",
+        "--radius-lg",
+        "--text-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "calendar": {
+      "purpose": "Shows a month in which people pick a day or a range of days.",
+      "exports": [
+        "Calendar",
+        "CalendarDayButton"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [
+        "button"
+      ],
+      "tokens": [
+        "--background",
+        "--foreground",
+        "--popover",
+        "--primary",
+        "--primary-foreground",
+        "--muted",
+        "--muted-foreground",
+        "--ring",
+        "--radius-md",
+        "--text-xs",
+        "--text-sm"
+      ],
+      "variables": [
+        "--cell-radius",
+        "--cell-size"
+      ],
+      "advice": "draft"
+    },
+    "card": {
+      "purpose": "Groups content and actions that belong to one thing.",
+      "exports": [
+        "Card",
+        "CardHeader",
+        "CardFooter",
+        "CardTitle",
+        "CardAction",
+        "CardDescription",
+        "CardContent"
+      ],
+      "options": {
+        "Card": {
+          "size": [
+            "default",
+            "sm"
+          ]
+        }
+      },
+      "defaults": {
+        "Card": {
+          "size": "default"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--card",
+        "--card-foreground",
+        "--muted",
+        "--muted-foreground",
+        "--radius-xl",
+        "--font-heading",
+        "--text-sm",
+        "--text-base",
+        "--shadow-xs",
+        "--border-width"
+      ],
+      "variables": [
+        "--card-spacing"
+      ],
+      "advice": "approved"
+    },
+    "carousel": {
+      "purpose": "Shows a row of items a few at a time, which people move through by swiping or with arrows.",
+      "exports": [
+        "Carousel",
+        "CarouselContent",
+        "CarouselItem",
+        "CarouselPrevious",
+        "CarouselNext",
+        "useCarousel"
+      ],
+      "options": {
+        "Carousel": {
+          "orientation": [
+            "horizontal",
+            "vertical"
+          ]
+        }
+      },
+      "defaults": {
+        "Carousel": {
+          "orientation": "horizontal"
+        }
+      },
+      "inherits": {
+        "CarouselPrevious": {
+          "from": "Button",
+          "options": [
+            "variant",
+            "size"
+          ]
+        },
+        "CarouselNext": {
+          "from": "Button",
+          "options": [
+            "variant",
+            "size"
+          ]
+        }
+      },
+      "needs": [
+        "button"
+      ],
+      "tokens": [],
+      "variables": [],
+      "advice": "draft"
+    },
+    "chart": {
+      "purpose": "Draws numbers as a chart in the design system's colors.",
+      "exports": [
+        "ChartContainer",
+        "ChartTooltip",
+        "ChartTooltipContent",
+        "ChartLegend",
+        "ChartLegendContent",
+        "ChartStyle"
+      ],
+      "options": {
+        "ChartTooltipContent": {
+          "indicator": [
+            "line",
+            "dot",
+            "dashed"
+          ]
+        }
+      },
+      "defaults": {
+        "ChartTooltipContent": {
+          "indicator": "dot"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--background",
+        "--foreground",
+        "--muted",
+        "--muted-foreground",
+        "--border",
+        "--radius-lg",
+        "--font-mono",
+        "--text-xs",
+        "--shadow-xl",
+        "--border-width"
+      ],
+      "variables": [
+        "--color-bg",
+        "--color-border"
+      ],
+      "advice": "approved"
+    },
+    "checkbox": {
+      "purpose": "Turns one option on or off, or picks several from a list.",
+      "exports": [
+        "Checkbox"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--primary",
+        "--primary-foreground",
+        "--destructive",
+        "--input",
+        "--ring",
+        "--radius",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "code-block": {
+      "purpose": "Shows code or commands with an optional title and a copy button.",
+      "exports": [
+        "CodeBlock",
+        "CodeBlockHeader",
+        "CodeBlockTitle",
+        "CodeBlockActions",
+        "CodeBlockCopyButton",
+        "CodeBlockContent",
+        "CodeBlockLine",
+        "CodeBlockFooter"
+      ],
+      "options": {
+        "CodeBlock": {
+          "variant": [
+            "default",
+            "destructive"
+          ],
+          "size": [
+            "default",
+            "sm"
+          ]
+        },
+        "CodeBlockLine": {
+          "variant": [
+            "default",
+            "added",
+            "removed",
+            "highlighted"
+          ]
+        }
+      },
+      "defaults": {
+        "CodeBlock": {
+          "variant": "default",
+          "size": "default"
+        },
+        "CodeBlockLine": {
+          "variant": "default"
+        }
+      },
+      "inherits": {
+        "CodeBlockCopyButton": {
+          "from": "Button",
+          "options": [
+            "variant",
+            "size"
+          ]
+        }
+      },
+      "needs": [
+        "button"
+      ],
+      "tokens": [
+        "--background",
+        "--foreground",
+        "--muted",
+        "--muted-foreground",
+        "--destructive",
+        "--input",
+        "--ring",
+        "--radius-lg",
+        "--font-sans",
+        "--font-mono",
+        "--text-xs",
+        "--text-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "collapsible": {
+      "purpose": "Shows and hides one section.",
+      "exports": [
+        "Collapsible",
+        "CollapsibleTrigger",
+        "CollapsibleContent"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [],
+      "variables": [],
+      "advice": "draft"
+    },
+    "combobox": {
+      "purpose": "Lets people find an option by typing.",
+      "exports": [
+        "Combobox",
+        "ComboboxInput",
+        "ComboboxContent",
+        "ComboboxList",
+        "ComboboxItem",
+        "ComboboxGroup",
+        "ComboboxLabel",
+        "ComboboxCollection",
+        "ComboboxEmpty",
+        "ComboboxSeparator",
+        "ComboboxChips",
+        "ComboboxChip",
+        "ComboboxChipsInput",
+        "ComboboxTrigger",
+        "ComboboxValue",
+        "useComboboxAnchor"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [
+        "button",
+        "input-group"
+      ],
+      "tokens": [
+        "--foreground",
+        "--popover",
+        "--popover-foreground",
+        "--muted",
+        "--muted-foreground",
+        "--accent",
+        "--accent-foreground",
+        "--destructive",
+        "--border",
+        "--input",
+        "--ring",
+        "--radius-sm",
+        "--radius-md",
+        "--radius-lg",
+        "--text-xs",
+        "--text-sm",
+        "--spacing",
+        "--shadow-md",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "command": {
+      "purpose": "Lets people search for an action or a page by typing its name.",
+      "exports": [
+        "Command",
+        "CommandDialog",
+        "CommandInput",
+        "CommandList",
+        "CommandEmpty",
+        "CommandGroup",
+        "CommandItem",
+        "CommandShortcut",
+        "CommandSeparator"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [
+        "dialog",
+        "input-group"
+      ],
+      "tokens": [
+        "--foreground",
+        "--popover",
+        "--popover-foreground",
+        "--muted",
+        "--muted-foreground",
+        "--border",
+        "--input",
+        "--radius-sm",
+        "--radius-lg",
+        "--radius-xl",
+        "--text-xs",
+        "--text-sm"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "context-menu": {
+      "purpose": "Opens a menu of actions where someone right-clicks or presses for a long time.",
+      "exports": [
+        "ContextMenu",
+        "ContextMenuTrigger",
+        "ContextMenuContent",
+        "ContextMenuItem",
+        "ContextMenuCheckboxItem",
+        "ContextMenuRadioItem",
+        "ContextMenuLabel",
+        "ContextMenuSeparator",
+        "ContextMenuShortcut",
+        "ContextMenuGroup",
+        "ContextMenuPortal",
+        "ContextMenuSub",
+        "ContextMenuSubContent",
+        "ContextMenuSubTrigger",
+        "ContextMenuRadioGroup"
+      ],
+      "options": {
+        "ContextMenuItem": {
+          "variant": [
+            "default",
+            "destructive"
+          ]
+        }
+      },
+      "defaults": {
+        "ContextMenuItem": {
+          "variant": "default"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--popover",
+        "--popover-foreground",
+        "--muted-foreground",
+        "--accent",
+        "--accent-foreground",
+        "--destructive",
+        "--border",
+        "--radius-md",
+        "--radius-lg",
+        "--text-xs",
+        "--text-sm",
+        "--shadow-md",
+        "--shadow-lg",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "data-table": {
+      "purpose": "Shows records in a table with sorting, search, pages, and row selection.",
+      "exports": [
+        "DataTable"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [
+        "button",
+        "checkbox",
+        "input",
+        "table"
+      ],
+      "tokens": [
+        "--muted-foreground",
+        "--radius-lg",
+        "--text-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "date-picker": {
+      "purpose": "Opens a calendar from a button, so people can choose a date or a range without typing.",
+      "exports": [
+        "DatePicker",
+        "DateRangePicker"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [
+        "button",
+        "calendar",
+        "popover"
+      ],
+      "tokens": [
+        "--muted-foreground"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "dialog": {
+      "purpose": "Asks for one short task or decision over the page.",
+      "exports": [
+        "Dialog",
+        "DialogClose",
+        "DialogContent",
+        "DialogDescription",
+        "DialogFooter",
+        "DialogHeader",
+        "DialogOverlay",
+        "DialogPortal",
+        "DialogTitle",
+        "DialogTrigger"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [
+        "button"
+      ],
+      "tokens": [
+        "--foreground",
+        "--popover",
+        "--popover-foreground",
+        "--muted",
+        "--muted-foreground",
+        "--radius-xl",
+        "--font-heading",
+        "--text-sm",
+        "--text-base",
+        "--shadow-lg",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "direction": {
+      "purpose": "Tells the components whether the page reads from left to right or from right to left.",
+      "exports": [
+        "DirectionProvider",
+        "useDirection"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [],
+      "variables": [],
+      "advice": "draft"
+    },
+    "drawer": {
+      "purpose": "Opens a panel from an edge of the screen that people can swipe away.",
+      "exports": [
+        "Drawer",
+        "DrawerPortal",
+        "DrawerOverlay",
+        "DrawerSwipeHandle",
+        "DrawerTrigger",
+        "DrawerClose",
+        "DrawerContent",
+        "DrawerHeader",
+        "DrawerFooter",
+        "DrawerTitle",
+        "DrawerDescription"
+      ],
+      "options": {
+        "Drawer": {
+          "swipeDirection": [
+            "up",
+            "right",
+            "down",
+            "left"
+          ]
+        }
+      },
+      "defaults": {
+        "Drawer": {
+          "swipeDirection": "down"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--popover",
+        "--popover-foreground",
+        "--muted",
+        "--muted-foreground",
+        "--radius-xl",
+        "--font-heading",
+        "--text-sm",
+        "--text-base",
+        "--shadow-lg",
+        "--border-width"
+      ],
+      "variables": [
+        "--bleed",
+        "--closed-transform",
+        "--drawer-content-height",
+        "--drawer-content-max-height",
+        "--drawer-content-width",
+        "--drawer-overlay-min-opacity",
+        "--peek",
+        "--stack-height",
+        "--stack-peek-offset",
+        "--stack-progress",
+        "--stack-scale",
+        "--stack-scale-base",
+        "--stack-shrink",
+        "--stack-step",
+        "--translate-x",
+        "--translate-y"
+      ],
+      "advice": "draft"
+    },
+    "dropdown-menu": {
+      "purpose": "Opens a list of actions from a button.",
+      "exports": [
+        "DropdownMenu",
+        "DropdownMenuPortal",
+        "DropdownMenuTrigger",
+        "DropdownMenuContent",
+        "DropdownMenuGroup",
+        "DropdownMenuLabel",
+        "DropdownMenuItem",
+        "DropdownMenuCheckboxItem",
+        "DropdownMenuRadioGroup",
+        "DropdownMenuRadioItem",
+        "DropdownMenuSeparator",
+        "DropdownMenuShortcut",
+        "DropdownMenuSub",
+        "DropdownMenuSubTrigger",
+        "DropdownMenuSubContent"
+      ],
+      "options": {
+        "DropdownMenuItem": {
+          "variant": [
+            "default",
+            "destructive"
+          ]
+        }
+      },
+      "defaults": {
+        "DropdownMenuItem": {
+          "variant": "default"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--popover",
+        "--popover-foreground",
+        "--muted-foreground",
+        "--accent",
+        "--accent-foreground",
+        "--destructive",
+        "--border",
+        "--radius-md",
+        "--radius-lg",
+        "--text-xs",
+        "--text-sm",
+        "--shadow-md",
+        "--shadow-lg",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "empty": {
+      "purpose": "Tells people that there is nothing here yet, and what to do next.",
+      "exports": [
+        "Empty",
+        "EmptyHeader",
+        "EmptyTitle",
+        "EmptyDescription",
+        "EmptyContent",
+        "EmptyMedia"
+      ],
+      "options": {
+        "EmptyMedia": {
+          "variant": [
+            "default",
+            "icon"
+          ]
+        }
+      },
+      "defaults": {
+        "EmptyMedia": {
+          "variant": "default"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--muted",
+        "--muted-foreground",
+        "--brand-11",
+        "--radius-lg",
+        "--radius-xl",
+        "--font-heading",
+        "--text-sm"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "field": {
+      "purpose": "Joins a form control with its label, help text, and error.",
+      "exports": [
+        "Field",
+        "FieldLabel",
+        "FieldDescription",
+        "FieldError",
+        "FieldGroup",
+        "FieldLegend",
+        "FieldSeparator",
+        "FieldSet",
+        "FieldContent",
+        "FieldTitle"
+      ],
+      "options": {
+        "FieldLegend": {
+          "variant": [
+            "legend",
+            "label"
+          ]
+        },
+        "Field": {
+          "orientation": [
+            "vertical",
+            "horizontal",
+            "responsive"
+          ]
+        }
+      },
+      "defaults": {
+        "FieldLegend": {
+          "variant": "legend"
+        },
+        "Field": {
+          "orientation": "vertical"
+        }
+      },
+      "inherits": {},
+      "needs": [
+        "label",
+        "separator"
+      ],
+      "tokens": [
+        "--background",
+        "--primary",
+        "--muted",
+        "--muted-foreground",
+        "--destructive",
+        "--ring",
+        "--brand-11",
+        "--radius-lg",
+        "--text-sm",
+        "--text-base",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "hover-card": {
+      "purpose": "Shows a small preview when someone points at a link or moves focus to it.",
+      "exports": [
+        "HoverCard",
+        "HoverCardTrigger",
+        "HoverCardContent"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--popover",
+        "--popover-foreground",
+        "--radius-lg",
+        "--text-sm",
+        "--shadow-md",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "input": {
+      "purpose": "Takes one line that people type: text, a number, an email or web address, a password, a date, or a file.",
+      "exports": [
+        "Input"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--muted-foreground",
+        "--destructive",
+        "--input",
+        "--ring",
+        "--radius-lg",
+        "--text-sm",
+        "--text-base",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "input-group": {
+      "purpose": "Adds text, icons, or buttons to an input, inside the same box.",
+      "exports": [
+        "InputGroup",
+        "InputGroupAddon",
+        "InputGroupButton",
+        "InputGroupText",
+        "InputGroupInput",
+        "InputGroupTextarea"
+      ],
+      "options": {
+        "InputGroupAddon": {
+          "align": [
+            "inline-start",
+            "inline-end",
+            "block-start",
+            "block-end"
+          ]
+        },
+        "InputGroupButton": {
+          "size": [
+            "xs",
+            "sm",
+            "icon-xs",
+            "icon-sm"
+          ],
+          "type": [
+            "button",
+            "submit",
+            "reset"
+          ]
+        }
+      },
+      "defaults": {
+        "InputGroupAddon": {
+          "align": "inline-start"
+        },
+        "InputGroupButton": {
+          "size": "xs",
+          "type": "button"
+        }
+      },
+      "inherits": {
+        "InputGroupButton": {
+          "from": "Button",
+          "options": [
+            "variant"
+          ]
+        }
+      },
+      "needs": [
+        "button",
+        "input",
+        "textarea"
+      ],
+      "tokens": [
+        "--muted-foreground",
+        "--destructive",
+        "--input",
+        "--ring",
+        "--radius",
+        "--radius-lg",
+        "--text-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "input-otp": {
+      "purpose": "Takes a one-time code, with one box for each character.",
+      "exports": [
+        "InputOTP",
+        "InputOTPGroup",
+        "InputOTPSlot",
+        "InputOTPSeparator"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--destructive",
+        "--input",
+        "--ring",
+        "--radius-lg",
+        "--text-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "item": {
+      "purpose": "Shows one thing in a row, with media, text, and actions.",
+      "exports": [
+        "Item",
+        "ItemMedia",
+        "ItemContent",
+        "ItemActions",
+        "ItemGroup",
+        "ItemSeparator",
+        "ItemTitle",
+        "ItemDescription",
+        "ItemHeader",
+        "ItemFooter"
+      ],
+      "options": {
+        "Item": {
+          "variant": [
+            "default",
+            "outline",
+            "muted"
+          ],
+          "size": [
+            "default",
+            "sm",
+            "xs"
+          ]
+        },
+        "ItemMedia": {
+          "variant": [
+            "default",
+            "icon",
+            "image"
+          ]
+        }
+      },
+      "defaults": {
+        "Item": {
+          "variant": "default",
+          "size": "default"
+        },
+        "ItemMedia": {
+          "variant": "default"
+        }
+      },
+      "inherits": {
+        "ItemSeparator": {
+          "from": "Separator",
+          "options": [
+            "orientation"
+          ]
+        }
+      },
+      "needs": [
+        "separator"
+      ],
+      "tokens": [
+        "--muted",
+        "--muted-foreground",
+        "--border",
+        "--ring",
+        "--brand-11",
+        "--radius-sm",
+        "--radius-lg",
+        "--text-xs",
+        "--text-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "kbd": {
+      "purpose": "Shows a key or a keyboard shortcut, so people can learn it while they work.",
+      "exports": [
+        "Kbd",
+        "KbdGroup"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--background",
+        "--muted",
+        "--muted-foreground",
+        "--radius-sm",
+        "--font-sans",
+        "--text-xs"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "label": {
+      "purpose": "Names one form control.",
+      "exports": [
+        "Label"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--text-sm"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "marker": {
+      "purpose": "Shows a small line between messages or events, such as a date or \"Ana joined\".",
+      "exports": [
+        "Marker",
+        "MarkerIcon",
+        "MarkerContent",
+        "markerVariants"
+      ],
+      "options": {
+        "Marker": {
+          "variant": [
+            "default",
+            "separator",
+            "border"
+          ]
+        },
+        "markerVariants": {
+          "variant": [
+            "default",
+            "separator",
+            "border"
+          ]
+        }
+      },
+      "defaults": {
+        "Marker": {
+          "variant": "default"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--muted-foreground",
+        "--border",
+        "--text-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "menubar": {
+      "purpose": "Shows a row of menus across the top of an app, as in a desktop program.",
+      "exports": [
+        "Menubar",
+        "MenubarPortal",
+        "MenubarMenu",
+        "MenubarTrigger",
+        "MenubarContent",
+        "MenubarGroup",
+        "MenubarSeparator",
+        "MenubarLabel",
+        "MenubarItem",
+        "MenubarShortcut",
+        "MenubarCheckboxItem",
+        "MenubarRadioGroup",
+        "MenubarRadioItem",
+        "MenubarSub",
+        "MenubarSubTrigger",
+        "MenubarSubContent"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {
+        "MenubarItem": {
+          "from": "DropdownMenuItem",
+          "options": [
+            "variant"
+          ]
+        }
+      },
+      "needs": [
+        "dropdown-menu"
+      ],
+      "tokens": [
+        "--foreground",
+        "--popover",
+        "--popover-foreground",
+        "--muted",
+        "--muted-foreground",
+        "--accent",
+        "--accent-foreground",
+        "--destructive",
+        "--border",
+        "--radius-sm",
+        "--radius-md",
+        "--radius-lg",
+        "--text-xs",
+        "--text-sm",
+        "--shadow-md",
+        "--shadow-lg",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "message": {
+      "purpose": "Lays out one message in a conversation: the picture, the name, the text, and small details.",
+      "exports": [
+        "MessageGroup",
+        "Message",
+        "MessageAvatar",
+        "MessageContent",
+        "MessageFooter",
+        "MessageHeader"
+      ],
+      "options": {
+        "Message": {
+          "align": [
+            "start",
+            "end"
+          ]
+        }
+      },
+      "defaults": {
+        "Message": {
+          "align": "start"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--muted",
+        "--muted-foreground",
+        "--text-xs",
+        "--text-sm"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "message-scroller": {
+      "purpose": "Holds a conversation that scrolls, and stays at the newest message while new text arrives.",
+      "exports": [
+        "MessageScrollerProvider",
+        "MessageScroller",
+        "MessageScrollerViewport",
+        "MessageScrollerContent",
+        "MessageScrollerItem",
+        "MessageScrollerButton",
+        "useMessageScroller",
+        "useMessageScrollerScrollable",
+        "useMessageScrollerVisibility"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {
+        "MessageScrollerButton": {
+          "from": "Button",
+          "options": [
+            "variant",
+            "size"
+          ]
+        }
+      },
+      "needs": [
+        "button"
+      ],
+      "tokens": [
+        "--background",
+        "--foreground",
+        "--muted",
+        "--border"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "native-select": {
+      "purpose": "Lets people choose one option from the browser's own list.",
+      "exports": [
+        "NativeSelect",
+        "NativeSelectOptGroup",
+        "NativeSelectOption"
+      ],
+      "options": {
+        "NativeSelect": {
+          "size": [
+            "sm",
+            "default"
+          ]
+        }
+      },
+      "defaults": {
+        "NativeSelect": {
+          "size": "default"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--primary",
+        "--primary-foreground",
+        "--muted-foreground",
+        "--destructive",
+        "--input",
+        "--ring",
+        "--radius-md",
+        "--radius-lg",
+        "--text-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "navigation-menu": {
+      "purpose": "Shows the main links of a site in a row.",
+      "exports": [
+        "NavigationMenu",
+        "NavigationMenuContent",
+        "NavigationMenuIndicator",
+        "NavigationMenuItem",
+        "NavigationMenuLink",
+        "NavigationMenuList",
+        "NavigationMenuTrigger",
+        "navigationMenuTriggerStyle",
+        "NavigationMenuPositioner"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--popover",
+        "--popover-foreground",
+        "--muted",
+        "--border",
+        "--ring",
+        "--radius-sm",
+        "--radius-md",
+        "--radius-lg",
+        "--text-sm",
+        "--shadow-sm",
+        "--shadow-md",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "pagination": {
+      "purpose": "Links to the pages of a long list.",
+      "exports": [
+        "Pagination",
+        "PaginationContent",
+        "PaginationEllipsis",
+        "PaginationItem",
+        "PaginationLink",
+        "PaginationNext",
+        "PaginationPrevious"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {
+        "PaginationLink": {
+          "from": "Button",
+          "options": [
+            "size"
+          ]
+        }
+      },
+      "needs": [
+        "button"
+      ],
+      "tokens": [],
+      "variables": [],
+      "advice": "approved"
+    },
+    "popover": {
+      "purpose": "Opens a small panel beside a button, for a short task or a few settings.",
+      "exports": [
+        "Popover",
+        "PopoverContent",
+        "PopoverDescription",
+        "PopoverHeader",
+        "PopoverTitle",
+        "PopoverTrigger"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--popover",
+        "--popover-foreground",
+        "--muted-foreground",
+        "--radius-lg",
+        "--text-sm",
+        "--shadow-md",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "progress": {
+      "purpose": "Shows how much of a task is done, as a bar that fills up.",
+      "exports": [
+        "Progress",
+        "ProgressTrack",
+        "ProgressIndicator",
+        "ProgressLabel",
+        "ProgressValue"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--primary",
+        "--muted",
+        "--muted-foreground",
+        "--text-sm"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "questionnaire": {
+      "purpose": "Asks a set of questions one at a time, with buttons to go back, skip, and go on.",
+      "exports": [
+        "Questionnaire",
+        "QuestionnaireActions",
+        "QuestionnaireChoice",
+        "QuestionnaireChoiceDescription",
+        "QuestionnaireChoices",
+        "QuestionnaireDescription",
+        "QuestionnaireError",
+        "QuestionnaireInput",
+        "QuestionnaireItem",
+        "QuestionnaireNext",
+        "QuestionnairePrevious",
+        "QuestionnaireProgress",
+        "QuestionnaireSkip",
+        "QuestionnaireSubmit",
+        "QuestionnaireTitle"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {
+        "QuestionnairePrevious": {
+          "from": "Button",
+          "options": [
+            "variant",
+            "size"
+          ]
+        },
+        "QuestionnaireSkip": {
+          "from": "Button",
+          "options": [
+            "variant",
+            "size"
+          ]
+        },
+        "QuestionnaireNext": {
+          "from": "Button",
+          "options": [
+            "variant",
+            "size"
+          ]
+        },
+        "QuestionnaireSubmit": {
+          "from": "Button",
+          "options": [
+            "variant",
+            "size"
+          ]
+        }
+      },
+      "needs": [
+        "button"
+      ],
+      "tokens": [
+        "--background",
+        "--primary",
+        "--primary-foreground",
+        "--muted",
+        "--muted-foreground",
+        "--destructive",
+        "--input",
+        "--ring",
+        "--radius",
+        "--radius-md",
+        "--radius-lg",
+        "--font-heading",
+        "--font-mono",
+        "--text-xs",
+        "--text-sm",
+        "--text-base",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "radio-group": {
+      "purpose": "Picks exactly one option from a short list.",
+      "exports": [
+        "RadioGroup",
+        "RadioGroupItem"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--primary",
+        "--primary-foreground",
+        "--destructive",
+        "--input",
+        "--ring",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "resizable": {
+      "purpose": "Splits a space into panels that people can make larger or smaller by dragging the line between them.",
+      "exports": [
+        "ResizableHandle",
+        "ResizablePanel",
+        "ResizablePanelGroup"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--background",
+        "--border",
+        "--ring",
+        "--radius-lg"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "scroll-area": {
+      "purpose": "Gives a part of the page its own scrolling, with thin scrollbars that look the same in every browser.",
+      "exports": [
+        "ScrollArea",
+        "ScrollBar"
+      ],
+      "options": {
+        "ScrollBar": {
+          "orientation": [
+            "horizontal",
+            "vertical"
+          ]
+        }
+      },
+      "defaults": {
+        "ScrollBar": {
+          "orientation": "vertical"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--border",
+        "--ring",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "select": {
+      "purpose": "Picks one option from a closed list.",
+      "exports": [
+        "Select",
+        "SelectContent",
+        "SelectGroup",
+        "SelectItem",
+        "SelectLabel",
+        "SelectScrollDownButton",
+        "SelectScrollUpButton",
+        "SelectSeparator",
+        "SelectTrigger",
+        "SelectValue"
+      ],
+      "options": {
+        "SelectTrigger": {
+          "size": [
+            "sm",
+            "default"
+          ]
+        }
+      },
+      "defaults": {
+        "SelectTrigger": {
+          "size": "default"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--popover",
+        "--popover-foreground",
+        "--muted-foreground",
+        "--accent",
+        "--accent-foreground",
+        "--destructive",
+        "--border",
+        "--input",
+        "--ring",
+        "--radius-md",
+        "--radius-lg",
+        "--text-xs",
+        "--text-sm",
+        "--shadow-md",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "separator": {
+      "purpose": "Draws a thin line between two groups of content.",
+      "exports": [
+        "Separator"
+      ],
+      "options": {
+        "Separator": {
+          "orientation": [
+            "horizontal",
+            "vertical"
+          ]
+        }
+      },
+      "defaults": {
+        "Separator": {
+          "orientation": "horizontal"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--border"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "sheet": {
+      "purpose": "Opens a panel at the edge of the screen for a task beside the page.",
+      "exports": [
+        "Sheet",
+        "SheetTrigger",
+        "SheetClose",
+        "SheetContent",
+        "SheetHeader",
+        "SheetFooter",
+        "SheetTitle",
+        "SheetDescription"
+      ],
+      "options": {
+        "SheetContent": {
+          "side": [
+            "top",
+            "right",
+            "bottom",
+            "left"
+          ]
+        }
+      },
+      "defaults": {
+        "SheetContent": {
+          "side": "right"
+        }
+      },
+      "inherits": {},
+      "needs": [
+        "button"
+      ],
+      "tokens": [
+        "--foreground",
+        "--popover",
+        "--popover-foreground",
+        "--muted-foreground",
+        "--font-heading",
+        "--text-sm",
+        "--text-base",
+        "--shadow-lg",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "sidebar": {
+      "purpose": "Shows the main navigation at the side of an app.",
+      "exports": [
+        "Sidebar",
+        "SidebarContent",
+        "SidebarFooter",
+        "SidebarGroup",
+        "SidebarGroupAction",
+        "SidebarGroupContent",
+        "SidebarGroupLabel",
+        "SidebarHeader",
+        "SidebarInput",
+        "SidebarInset",
+        "SidebarMenu",
+        "SidebarMenuAction",
+        "SidebarMenuBadge",
+        "SidebarMenuButton",
+        "SidebarMenuItem",
+        "SidebarMenuSkeleton",
+        "SidebarMenuSub",
+        "SidebarMenuSubButton",
+        "SidebarMenuSubItem",
+        "SidebarProvider",
+        "SidebarRail",
+        "SidebarSeparator",
+        "SidebarTrigger",
+        "useSidebar"
+      ],
+      "options": {
+        "Sidebar": {
+          "side": [
+            "left",
+            "right"
+          ],
+          "variant": [
+            "sidebar",
+            "floating",
+            "inset"
+          ],
+          "collapsible": [
+            "offcanvas",
+            "icon",
+            "none"
+          ]
+        },
+        "SidebarMenuButton": {
+          "variant": [
+            "default",
+            "outline"
+          ],
+          "size": [
+            "default",
+            "sm",
+            "lg"
+          ]
+        },
+        "SidebarMenuSubButton": {
+          "size": [
+            "sm",
+            "md"
+          ]
+        }
+      },
+      "defaults": {
+        "Sidebar": {
+          "side": "left",
+          "variant": "sidebar",
+          "collapsible": "offcanvas"
+        },
+        "SidebarMenuButton": {
+          "variant": "default",
+          "size": "default"
+        },
+        "SidebarMenuSubButton": {
+          "size": "md"
+        }
+      },
+      "inherits": {
+        "SidebarTrigger": {
+          "from": "Button",
+          "options": [
+            "variant",
+            "size"
+          ]
+        },
+        "SidebarSeparator": {
+          "from": "Separator",
+          "options": [
+            "orientation"
+          ]
+        }
+      },
+      "needs": [
+        "button",
+        "input",
+        "separator",
+        "sheet",
+        "skeleton",
+        "tooltip",
+        "use-mobile"
+      ],
+      "tokens": [
+        "--background",
+        "--sidebar",
+        "--sidebar-foreground",
+        "--sidebar-accent",
+        "--sidebar-accent-foreground",
+        "--sidebar-border",
+        "--sidebar-ring",
+        "--radius-md",
+        "--radius-lg",
+        "--radius-xl",
+        "--text-xs",
+        "--text-sm",
+        "--spacing",
+        "--shadow-sm",
+        "--border-width"
+      ],
+      "variables": [
+        "--sidebar-width",
+        "--sidebar-width-icon",
+        "--skeleton-width"
+      ],
+      "advice": "approved"
+    },
+    "skeleton": {
+      "purpose": "Holds the place of content that is loading, in the same shape.",
+      "exports": [
+        "Skeleton"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--muted",
+        "--radius-md"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "slider": {
+      "purpose": "Picks a number or a range by dragging.",
+      "exports": [
+        "Slider"
+      ],
+      "options": {
+        "Slider": {
+          "orientation": [
+            "horizontal",
+            "vertical"
+          ]
+        }
+      },
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--primary",
+        "--muted",
+        "--ring",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "spinner": {
+      "purpose": "Shows that something is loading when nobody knows how long it takes.",
+      "exports": [
+        "Spinner"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [],
+      "variables": [],
+      "advice": "approved"
+    },
+    "switch": {
+      "purpose": "Turns one setting on or off, at once.",
+      "exports": [
+        "Switch"
+      ],
+      "options": {
+        "Switch": {
+          "size": [
+            "sm",
+            "default"
+          ]
+        }
+      },
+      "defaults": {
+        "Switch": {
+          "size": "default"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--background",
+        "--foreground",
+        "--primary",
+        "--primary-foreground",
+        "--destructive",
+        "--input",
+        "--ring",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "table": {
+      "purpose": "Shows rows and columns of data that people read and compare.",
+      "exports": [
+        "Table",
+        "TableHeader",
+        "TableBody",
+        "TableFooter",
+        "TableHead",
+        "TableRow",
+        "TableCell",
+        "TableCaption"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--muted",
+        "--muted-foreground",
+        "--text-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "tabs": {
+      "purpose": "Shows one of a few related views in the same place.",
+      "exports": [
+        "Tabs",
+        "TabsList",
+        "TabsTrigger",
+        "TabsContent",
+        "tabsListVariants"
+      ],
+      "options": {
+        "Tabs": {
+          "orientation": [
+            "horizontal",
+            "vertical"
+          ]
+        },
+        "TabsList": {
+          "variant": [
+            "default",
+            "line"
+          ]
+        },
+        "tabsListVariants": {
+          "variant": [
+            "default",
+            "line"
+          ]
+        }
+      },
+      "defaults": {
+        "Tabs": {
+          "orientation": "horizontal"
+        },
+        "TabsList": {
+          "variant": "default"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--background",
+        "--foreground",
+        "--muted",
+        "--muted-foreground",
+        "--input",
+        "--ring",
+        "--radius-md",
+        "--radius-lg",
+        "--text-sm",
+        "--shadow-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "approved"
+    },
+    "textarea": {
+      "purpose": "Takes text with several lines.",
+      "exports": [
+        "Textarea"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--muted-foreground",
+        "--destructive",
+        "--input",
+        "--ring",
+        "--radius-lg",
+        "--text-sm",
+        "--text-base",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "toast": {
+      "purpose": "Shows a short message about something that just happened.",
+      "exports": [
+        "Toaster",
+        "Toast",
+        "ToastAction",
+        "ToastClose",
+        "ToastContent",
+        "ToastDescription",
+        "ToastPortal",
+        "ToastProvider",
+        "ToastTitle",
+        "ToastViewport",
+        "createToastManager",
+        "toast",
+        "useToastManager"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [
+        "button"
+      ],
+      "tokens": [
+        "--foreground",
+        "--popover",
+        "--popover-foreground",
+        "--muted-foreground",
+        "--destructive",
+        "--ring",
+        "--radius-2xl",
+        "--text-sm",
+        "--shadow-lg",
+        "--border-width"
+      ],
+      "variables": [
+        "--gap",
+        "--height",
+        "--offset-y",
+        "--peek",
+        "--scale",
+        "--shrink"
+      ],
+      "advice": "approved"
+    },
+    "toggle": {
+      "purpose": "A button that stays pressed.",
+      "exports": [
+        "Toggle",
+        "toggleVariants"
+      ],
+      "options": {
+        "Toggle": {
+          "variant": [
+            "default",
+            "outline"
+          ],
+          "size": [
+            "default",
+            "sm",
+            "lg"
+          ]
+        },
+        "toggleVariants": {
+          "variant": [
+            "default",
+            "outline"
+          ],
+          "size": [
+            "default",
+            "sm",
+            "lg"
+          ]
+        }
+      },
+      "defaults": {
+        "Toggle": {
+          "variant": "default",
+          "size": "default"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--foreground",
+        "--muted",
+        "--destructive",
+        "--input",
+        "--ring",
+        "--radius-md",
+        "--radius-lg",
+        "--text-sm",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "toggle-group": {
+      "purpose": "A set of toggles that belong together.",
+      "exports": [
+        "ToggleGroup",
+        "ToggleGroupItem"
+      ],
+      "options": {
+        "ToggleGroup": {
+          "orientation": [
+            "horizontal",
+            "vertical"
+          ]
+        }
+      },
+      "defaults": {
+        "ToggleGroup": {
+          "orientation": "horizontal"
+        }
+      },
+      "inherits": {
+        "ToggleGroup": {
+          "from": "Toggle",
+          "options": [
+            "variant",
+            "size"
+          ]
+        },
+        "ToggleGroupItem": {
+          "from": "Toggle",
+          "options": [
+            "variant",
+            "size"
+          ]
+        }
+      },
+      "needs": [
+        "toggle"
+      ],
+      "tokens": [
+        "--radius-md",
+        "--radius-lg",
+        "--border-width"
+      ],
+      "variables": [
+        "--gap"
+      ],
+      "advice": "draft"
+    },
+    "tooltip": {
+      "purpose": "Shows a short hint when someone points at a control or moves focus to it.",
+      "exports": [
+        "Tooltip",
+        "TooltipTrigger",
+        "TooltipContent",
+        "TooltipProvider"
+      ],
+      "options": {},
+      "defaults": {},
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--background",
+        "--foreground",
+        "--radius-sm",
+        "--radius-md",
+        "--text-xs"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "trace": {
+      "purpose": "Shows the steps an assistant took, with the state of each one.",
+      "exports": [
+        "Trace",
+        "TraceLine",
+        "TraceIcon",
+        "TraceTitle",
+        "TraceDescription",
+        "TraceCollapsible",
+        "TraceCollapsibleTrigger",
+        "TraceCollapsibleContent"
+      ],
+      "options": {
+        "TraceLine": {
+          "status": [
+            "running",
+            "error",
+            "pending"
+          ]
+        }
+      },
+      "defaults": {},
+      "inherits": {},
+      "needs": [
+        "collapsible"
+      ],
+      "tokens": [
+        "--foreground",
+        "--muted-foreground",
+        "--destructive",
+        "--ring",
+        "--radius-md",
+        "--text-sm",
+        "--spacing",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    },
+    "typography": {
+      "purpose": "Sets headings, paragraphs, lists, and quotes in the design system's type.",
+      "exports": [
+        "Heading",
+        "Text",
+        "List",
+        "Blockquote",
+        "InlineCode"
+      ],
+      "options": {
+        "Heading": {
+          "level": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        "Text": {
+          "variant": [
+            "body",
+            "lead",
+            "small",
+            "muted"
+          ]
+        }
+      },
+      "defaults": {
+        "Text": {
+          "variant": "body"
+        }
+      },
+      "inherits": {},
+      "needs": [],
+      "tokens": [
+        "--muted",
+        "--muted-foreground",
+        "--radius-sm",
+        "--font-heading",
+        "--font-mono",
+        "--text-sm",
+        "--text-base",
+        "--text-lg",
+        "--text-xl",
+        "--text-2xl",
+        "--text-3xl",
+        "--text-4xl",
+        "--border-width"
+      ],
+      "variables": [],
+      "advice": "draft"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+name: Design system
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      # Checks only the files that this pull request changes.
+      - run: node design-system/check.mjs --changed "origin/${{ github.base_ref }}"

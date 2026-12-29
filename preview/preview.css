@@ -1,0 +1,5 @@
+@import "../tokens/fonts.css";
+@import "tailwindcss" source("..");
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "../tokens/theme.css";

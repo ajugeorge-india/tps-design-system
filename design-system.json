@@ -1,0 +1,88 @@
+{
+  "name": "TPS",
+  "version": 1,
+  "libraryVersion": "4.24.1-11c8a40c",
+  "config": {
+    "grid": {
+      "gutter": 16,
+      "margin": 16,
+      "columns": 12,
+      "breakpoints": {
+        "lg": 1024,
+        "md": 768,
+        "sm": 640,
+        "xl": 1280,
+        "2xl": 1536
+      }
+    },
+    "brief": {
+      "goals": "",
+      "problem": "",
+      "nonGoals": "",
+      "overview": ""
+    },
+    "color": {
+      "brand": "#ba088b",
+      "neutral": "#71717a",
+      "overrides": {
+        "dark": {},
+        "light": {}
+      },
+      "destructive": "#dc2626"
+    },
+    "border": {
+      "width": 1
+    },
+    "radius": {
+      "base": 4
+    },
+    "library": "shadcn",
+    "spacing": {
+      "base": 4
+    },
+    "elevation": {
+      "dark": {
+        "blur": 52,
+        "color": "#000000",
+        "strength": 30
+      },
+      "light": {
+        "blur": 102,
+        "color": "#000000",
+        "strength": 10
+      }
+    },
+    "typography": {
+      "body": {
+        "family": "Inter",
+        "weights": [
+          400,
+          500,
+          600,
+          700
+        ]
+      },
+      "mono": {
+        "family": "Roboto Mono",
+        "weights": [
+          400,
+          500,
+          600,
+          700
+        ]
+      },
+      "ratio": 1.125,
+      "heading": {
+        "family": "Inter",
+        "weights": [
+          400,
+          500,
+          600,
+          700
+        ]
+      },
+      "baseSize": 14
+    },
+    "formatVersion": 1
+  }
+}
