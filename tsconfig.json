@@ -11,5 +11,5 @@
     "types": ["vite/client"],
     "paths": { "@/*": ["./*"] }
   },
-  "include": ["components", "hooks", "preview", "screens"]
+  "include": ["components", "hooks", "layouts", "preview", "screens"]
 }

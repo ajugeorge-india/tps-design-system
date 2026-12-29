@@ -27,14 +27,14 @@ These are the only design system components. Read a component's rules file befor
 | [context-menu](context-menu.md) | Opens a menu of actions where someone right-clicks or presses for a long time. | draft |
 | [data-table](data-table.md) | Shows records in a table with sorting, search, pages, and row selection. | approved |
 | [date-picker](date-picker.md) | Opens a calendar from a button, so people can choose a date or a range without typing. | approved |
-| [dialog](dialog.md) | Asks for one short task or decision over the page. | approved |
+| [dialog](dialog.md) | Asks for one short task or decision over the page. | draft |
 | [direction](direction.md) | Tells the components whether the page reads from left to right or from right to left. | draft |
 | [drawer](drawer.md) | Opens a panel from an edge of the screen that people can swipe away. | draft |
 | [dropdown-menu](dropdown-menu.md) | Opens a list of actions from a button. | approved |
 | [empty](empty.md) | Tells people that there is nothing here yet, and what to do next. | approved |
-| [field](field.md) | Joins a form control with its label, help text, and error. | approved |
+| [field](field.md) | Joins a form control with its label, help text, and error. | draft |
 | [hover-card](hover-card.md) | Shows a small preview when someone points at a link or moves focus to it. | draft |
-| [input](input.md) | Takes one line that people type: text, a number, an email or web address, a password, a date, or a file. | approved |
+| [input](input.md) | Takes one line that people type: text, a number, an email or web address, a password, a date, or a file. | draft |
 | [input-group](input-group.md) | Adds text, icons, or buttons to an input, inside the same box. | draft |
 | [input-otp](input-otp.md) | Takes a one-time code, with one box for each character. | draft |
 | [item](item.md) | Shows one thing in a row, with media, text, and actions. | approved |
@@ -50,7 +50,7 @@ These are the only design system components. Read a component's rules file befor
 | [popover](popover.md) | Opens a small panel beside a button, for a short task or a few settings. | draft |
 | [progress](progress.md) | Shows how much of a task is done, as a bar that fills up. | approved |
 | [questionnaire](questionnaire.md) | Asks a set of questions one at a time, with buttons to go back, skip, and go on. | draft |
-| [radio-group](radio-group.md) | Picks exactly one option from a short list. | approved |
+| [radio-group](radio-group.md) | Picks exactly one option from a short list. | draft |
 | [resizable](resizable.md) | Splits a space into panels that people can make larger or smaller by dragging the line between them. | draft |
 | [scroll-area](scroll-area.md) | Gives a part of the page its own scrolling, with thin scrollbars that look the same in every browser. | draft |
 | [select](select.md) | Picks one option from a closed list. | approved |
@@ -60,7 +60,7 @@ These are the only design system components. Read a component's rules file befor
 | [skeleton](skeleton.md) | Holds the place of content that is loading, in the same shape. | approved |
 | [slider](slider.md) | Picks a number or a range by dragging. | draft |
 | [spinner](spinner.md) | Shows that something is loading when nobody knows how long it takes. | approved |
-| [switch](switch.md) | Turns one setting on or off, at once. | approved |
+| [switch](switch.md) | Turns one setting on or off, at once. | draft |
 | [table](table.md) | Shows rows and columns of data that people read and compare. | approved |
 | [tabs](tabs.md) | Shows one of a few related views in the same place. | approved |
 | [textarea](textarea.md) | Takes text with several lines. | draft |

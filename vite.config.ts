@@ -15,13 +15,13 @@ export default defineConfig({
       // written again, without a restart.
       name: "watch-screens",
       configureServer(server) {
-        const folder = `${root}/screens`
+        const folders = [`${root}/screens`, `${root}/layouts`]
         const refresh = (file: string) => {
-          if (!file.startsWith(folder)) return
+          if (!folders.some((folder) => file.startsWith(folder))) return
           server.moduleGraph.invalidateAll()
           server.ws.send({ type: "full-reload" })
         }
-        server.watcher.add(folder)
+        server.watcher.add(folders)
         server.watcher.on("add", refresh).on("unlink", refresh)
       },
     },
