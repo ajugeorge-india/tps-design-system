@@ -2,8 +2,8 @@
 status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
-adviceHash: 4c4a3ed536f8e183
-sourceHash: 3c8d0e67599b7d01
+adviceHash: 7291250aff9face4
+sourceHash: bfc130f74fa44e6e
 ---
 
 # table
@@ -67,6 +67,7 @@ None.
 - **TB2** **Must:** Set `className="text-right"` on numbers, in both `TableHead` and `TableCell`.
 - **TB3** **Must:** Say what the table shows in `TableCaption`, or in a heading above it.
 - **TB4** **Must:** Do not put `onClick` on a row. Put a link in the first cell.
+- **TB7** **Advice:** For a table that only screen readers need, such as the numbers of a chart, set `className="sr-only"` on `Table`.
 - **TB5** **Advice:** Put the name of the thing in the first column, with `className="font-medium"`.
 - **TB6** **Advice:** Use `TableFooter` for sums.
 

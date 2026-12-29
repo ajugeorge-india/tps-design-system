@@ -2,7 +2,7 @@
 status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
-adviceHash: c3515d227b14d348
+adviceHash: 92efe25f44a61b80
 sourceHash: d752f4bd92525c4b
 ---
 
@@ -73,10 +73,11 @@ import {
 
 ## Rules
 
-- **IT1** **Must:** Put the text in `ItemTitle` and `ItemDescription` inside `ItemContent`.
+- **IT1** **Must:** Put the text in `ItemTitle` and `ItemDescription` inside `ItemContent`. Put a value at the end of the row, such as a price, a date, or a badge, in `ItemActions`.
 - **IT2** **Must:** In `ItemGroup`, give each `Item` `role="listitem"`. If the item is a link, put it in `<div role="listitem">`.
 - **IT3** **Must:** Make the whole row a link with `render`, or put buttons in `ItemActions`, but not both.
-- **IT4** **Must:** Give each button in `ItemActions` a name that includes the item, such as "Remove Ana Kovač".
+- **IT4** **Must:** Give each button in `ItemActions` a name that includes the item, such as "Remove Ana Kovač". If the button shows text, start the name with exactly that text.
+- **IT7** **Must:** When an action removes the row, move the focus to the next row, or to the heading of the list. Otherwise people who use a keyboard lose their place.
 - **IT5** **Advice:** Use `ItemSeparator` between `default` items. Items with an edge need none.
 - **IT6** **Advice:** Keep `ItemDescription` to one line. It is cut off after two.
 

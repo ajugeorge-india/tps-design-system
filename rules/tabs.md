@@ -2,8 +2,8 @@
 status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
-adviceHash: a1a173dc03925142
-sourceHash: 7c38b2f0d8090324
+adviceHash: b9db9d90533b5c36
+sourceHash: d94e4c51f93b7051
 ---
 
 # tabs
@@ -85,7 +85,7 @@ import {
 - **T3** **Must:** Give `TabsList` an `aria-label` that says what the tabs are about.
 - **T4** **Must:** Give each tab with a form its own Save button. Do not make one button save fields in a tab that is hidden.
 - **T5** **Must:** Do not put tabs inside tabs.
-- **T6** **Must:** When tabs are the main way around a page, change the address with the tab, so that people can link to a view and use the Back button. Use the router of the project, or `history` as in the second example. Tabs inside a card or form do not need this.
+- **T6** **Must:** When tabs hold the main content of a page, such as "Inbox" and "Archived", change the address with the tab, so that people can link to a view and use the Back button. Use the router of the project, or `history` as in the second example. Tabs inside a card or form do not need this.
 - **T7** **Must:** Do not use more than 7 tabs. Use links at the side instead.
 - **T8** **Advice:** Use 2 to 5 tabs. Give each a name of one to three words, in the same form as the others.
 - **T9** **Advice:** Use the `default` variant. Use `line` for the main tabs of a page.

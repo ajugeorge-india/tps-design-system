@@ -2,8 +2,8 @@
 status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
-adviceHash: e776d081f2a76063
-sourceHash: 5cc40bac6b581c93
+adviceHash: 06a1603ae1b49738
+sourceHash: 1e10b1a827e5c68d
 ---
 
 # sidebar
@@ -97,7 +97,7 @@ import {
 - **SB1** **Must:** Put one `SidebarProvider` around the whole page, with `Sidebar` first and `SidebarInset` after it.
 - **SB2** **Must:** `SidebarInset` is the `main` element of the page. Do not put another `main` in it.
 - **SB3** **Must:** Put `SidebarTrigger` in the header of the page, so that people can open the sidebar again.
-- **SB4** **Must:** For links, use `render={<a href="/orders" />}` on `SidebarMenuButton`, and set `isActive` on the current one. Also set `aria-current="page"` on that link.
+- **SB4** **Must:** For links, use `render={<a href="/orders" />}` on `SidebarMenuButton`, and set `isActive` on the current one. Also set `aria-current="page"` on that link. If the page is below an item and has no link of its own, set only `isActive` on the item.
 - **SB5** **Must:** With `collapsible="icon"`, set `tooltip` on every `SidebarMenuButton`, and put the label in a `span`.
 - **SB6** **Must:** Put items in this order: `SidebarContent`, `SidebarGroup`, `SidebarGroupContent`, `SidebarMenu`, `SidebarMenuItem`.
 - **SB7** **Advice:** Put the name of the product or team in `SidebarHeader`, and the account in `SidebarFooter`.

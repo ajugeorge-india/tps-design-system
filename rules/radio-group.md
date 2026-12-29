@@ -2,8 +2,8 @@
 status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
-adviceHash: 32e02ac1e2ebd51c
-sourceHash: b1816efdeecdd7bb
+adviceHash: 5ae1f51f86aaf8de
+sourceHash: 6c0f12475e41b215
 ---
 
 # radio-group
@@ -59,6 +59,8 @@ None.
 - **RG2** **Must:** Name the question with `FieldSet` and `FieldLegend`, and repeat it in `aria-label` on `RadioGroup`.
 - **RG3** **Must:** Read the choice with `onValueChange`. There is no `onChange` with an event.
 - **RG4** **Must:** If people may choose nothing, add an option for it, such as "No preference". A choice cannot be taken back.
+- **RG6** **Must:** To show an error, set `data-invalid` on `FieldSet`, give `FieldError` an `id`, and set `aria-describedby` on `RadioGroup` to that `id`.
+- **RG7** **Must:** If a choice is saved at once, set `readOnly` on `RadioGroup` while it is being saved, and go back to the saved choice if that fails. Say "Saved" in the text below `FieldLegend`, so that the page does not move.
 - **RG5** **Advice:** Preselect the option that is right for most people, and put it first.
 
 ## Accessibility

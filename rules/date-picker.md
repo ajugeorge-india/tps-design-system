@@ -3,7 +3,7 @@ status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
 adviceHash: 7bfba01b89fdb364
-sourceHash: 683d459200b3cf79
+sourceHash: bb96476e70fa6df8
 ---
 
 # date-picker

@@ -2,7 +2,7 @@
 status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
-adviceHash: c15f062dd66d21b3
+adviceHash: a8bf1fbac9a00733
 sourceHash: a552be5a81fba9d9
 ---
 
@@ -31,7 +31,7 @@ no icon.
 
 - For an error that people must fix. Use `alert` or `FieldError`, which stay.
 - For a question. Use `alert-dialog`.
-- For something that the page already shows.
+- For something that the page already shows, such as a result that takes the place of the page.
 
 ## States
 
@@ -72,10 +72,10 @@ None.
 
 ## Rules
 
-- **TO1** **Must:** Put one `<Toaster />` in the layout of the app, not in each page. Without it, nothing appears.
+- **TO1** **Must:** Put one `<Toaster />` in the layout of the app, not in each page. Without it, nothing appears. A screen in the repository of the design system has no layout, so it brings its own.
 - **TO2** **Must:** Call `toast.add` with an object. `toast("Saved")` and `toast.success("Saved")` do not exist here.
 - **TO3** **Must:** Keep the title to a few words that say what happened. Do not write only "Success".
-- **TO4** **Must:** If it has an action, set `timeout: 10000` or more, and offer the same action elsewhere.
+- **TO4** **Must:** If it has an action, set `timeout: 10000` or more, and offer the same action elsewhere, such as in a list of archived messages. Close the toast when the action was done there.
 - **TO5** **Must:** The action does not close the toast. Keep the id that `toast.add` returns, and call `toast.close(id)` in `onClick`.
 - **TO6** **Must:** Do not show important information only in a toast. People may miss it.
 - **TO7** **Advice:** Show one toast for one action, not one for each item.

@@ -2,7 +2,7 @@
 status: approved
 reviewer: the product owner
 reviewedOn: 2026-12-29
-adviceHash: 87973d930b52b743
+adviceHash: 03537fa8ed6a53a9
 sourceHash: b7dd99bc0cdaf373
 ---
 
@@ -31,7 +31,7 @@ on larger screens, which suits a few fields or a sentence or two.
 ### When not to use
 
 - For a long form or a task with many steps. Use a page.
-- To say that something worked. Show the message on the page.
+- To say that something worked. Use `toast`.
 - From inside another dialog. Put the content in the first one.
 - Without being asked. A dialog must not open by itself when a page loads.
 - For information that people may want to see while they work on the page.
@@ -74,13 +74,14 @@ None.
 ## Rules
 
 - **D1** **Must:** Always include `DialogTitle`. Add `DialogDescription` when the title does not say everything.
-- **D2** **Must:** Open it with `<DialogTrigger render={<Button />}>` and cancel with `<DialogClose render={<Button variant="outline" />}>`. Do not put a `Button` inside either one.
+- **D2** **Must:** Open it with `<DialogTrigger render={<Button />}>` and cancel with `<DialogClose render={<Button variant="outline" />}>`. Do not put a `Button` inside either one. One dialog for all rows of a list is the exception: put it once outside the list, without a trigger, and control `open` with the chosen row. Keep the row until the dialog has closed, so that its text does not change while it fades out.
 - **D3** **Must:** In `DialogFooter`, put the cancel button first and the main action last.
 - **D4** **Must:** Before deleting, name the item and what will be lost, use a `destructive` button, and repeat the action on it, such as "Delete project". Never use "OK" or "Yes".
 - **D5** **Must:** For a form, put one `form` with `className="grid gap-4"` around the fields and `DialogFooter`, inside `DialogContent`.
 - **D6** **Must:** Do not open a dialog from a dialog.
 - **D7** **Must:** Open a dialog only when someone asks for it, not when a page loads.
 - **D8** **Must:** If the action takes time or can fail, control `open` yourself. Close it only after the action worked, and show an error inside it.
+- **D10** **Must:** If the action removes the button that opened the dialog, set `finalFocus` on `DialogContent` to something that stays, such as a ref on the heading of the list with `tabIndex={-1}`.
 - **D9** **Advice:** Keep it short enough to fit the screen. It does not scroll by itself. If it must hold more, put `className="max-h-[60vh] overflow-y-auto"` on the element around the long part.
 
 ## Accessibility
