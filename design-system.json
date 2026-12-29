@@ -1,6 +1,6 @@
 {
   "name": "TPS",
-  "version": 5,
+  "version": 9,
   "libraryVersion": "4.24.1-11c8a40c",
   "config": {
     "grid": {
@@ -22,7 +22,7 @@
       "overview": ""
     },
     "color": {
-      "brand": "#245bff",
+      "brand": "#ff299b",
       "neutral": "#b0b0b0",
       "overrides": {
         "dark": {},

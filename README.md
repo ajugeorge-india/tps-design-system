@@ -1,11 +1,11 @@
 # TPS
 
-Version 5 of a design system built on [shadcn/ui](https://ui.shadcn.com), Base UI version,
+Version 9 of a design system built on [shadcn/ui](https://ui.shadcn.com), Base UI version,
 Nova style. It was made with the Design System Generator, so change it there and not here.
 
 | Foundation | Value |
 |---|---|
-| Color | Brand `#245bff`, neutral `#b0b0b0`, destructive `#dc2626` |
+| Color | Brand `#ff299b`, neutral `#b0b0b0`, destructive `#dc2626` |
 | Typography | Inter for headings, Inter for text, Roboto Mono for code. Base size 14 px |
 | Spacing | One step is 4 px |
 | Radius | 4 px |
