@@ -1,6 +1,6 @@
 {
   "name": "TPS",
-  "version": 11,
+  "version": 12,
   "libraryVersion": "4.24.1-7b303656",
   "config": {
     "grid": {
@@ -8,8 +8,8 @@
       "margin": 16,
       "columns": 12,
       "breakpoints": {
-        "lg": 1024,
-        "md": 768,
+        "lg": 1052,
+        "md": 819,
         "sm": 640,
         "xl": 1280,
         "2xl": 1536
@@ -22,7 +22,7 @@
       "overview": ""
     },
     "color": {
-      "brand": "#0d55fd",
+      "brand": "#136f01",
       "neutral": "#b0b0b0",
       "overrides": {
         "dark": {},
@@ -37,7 +37,7 @@
       "width": 1
     },
     "radius": {
-      "base": 4
+      "base": 5
     },
     "library": "shadcn",
     "spacing": {

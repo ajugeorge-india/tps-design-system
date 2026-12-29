@@ -1,17 +1,17 @@
 /* Generated from design-system.json. Do not edit by hand. */
 :root {
-  --brand-1: oklch(0.993 0.0032 263.19);
-  --brand-2: oklch(0.982 0.0084 263.19);
-  --brand-3: oklch(0.955 0.0212 263.19);
-  --brand-4: oklch(0.93 0.0334 263.19);
-  --brand-5: oklch(0.905 0.0457 263.19);
-  --brand-6: oklch(0.875 0.0609 263.19);
-  --brand-7: oklch(0.83 0.0843 263.19);
-  --brand-8: oklch(0.76 0.1223 263.19);
-  --brand-9: oklch(0.5325 0.2563 263.19);
-  --brand-10: oklch(0.4825 0.2481 263.19);
-  --brand-11: oklch(0.5 0.2435 263.19);
-  --brand-12: oklch(0.25 0.1281 263.19);
+  --brand-1: oklch(0.993 0.0047 141.35);
+  --brand-2: oklch(0.982 0.0094 141.35);
+  --brand-3: oklch(0.955 0.0218 141.35);
+  --brand-4: oklch(0.93 0.0374 141.35);
+  --brand-5: oklch(0.905 0.053 141.35);
+  --brand-6: oklch(0.875 0.0686 141.35);
+  --brand-7: oklch(0.83 0.0873 141.35);
+  --brand-8: oklch(0.76 0.1169 141.35);
+  --brand-9: oklch(0.472 0.1558 141.35);
+  --brand-10: oklch(0.422 0.1399 141.35);
+  --brand-11: oklch(0.5 0.1481 141.35);
+  --brand-12: oklch(0.25 0.0779 141.35);
   --neutral-1: oklch(0.993 0 0);
   --neutral-2: oklch(0.982 0 0);
   --neutral-3: oklch(0.955 0 0);
@@ -50,18 +50,18 @@
 }
 
 .dark {
-  --brand-1: oklch(0.165 0.0308 263.19);
-  --brand-2: oklch(0.195 0.041 263.19);
-  --brand-3: oklch(0.235 0.0718 263.19);
-  --brand-4: oklch(0.265 0.0974 263.19);
-  --brand-5: oklch(0.295 0.1179 263.19);
-  --brand-6: oklch(0.335 0.1384 263.19);
-  --brand-7: oklch(0.39 0.164 263.19);
-  --brand-8: oklch(0.48 0.205 263.19);
-  --brand-9: oklch(0.5325 0.2563 263.19);
-  --brand-10: oklch(0.4825 0.2481 263.19);
-  --brand-11: oklch(0.77 0.1168 263.19);
-  --brand-12: oklch(0.94 0.0285 263.19);
+  --brand-1: oklch(0.165 0.0187 141.35);
+  --brand-2: oklch(0.195 0.0249 141.35);
+  --brand-3: oklch(0.235 0.0436 141.35);
+  --brand-4: oklch(0.265 0.0592 141.35);
+  --brand-5: oklch(0.295 0.0717 141.35);
+  --brand-6: oklch(0.335 0.0842 141.35);
+  --brand-7: oklch(0.39 0.0997 141.35);
+  --brand-8: oklch(0.48 0.1247 141.35);
+  --brand-9: oklch(0.472 0.1558 141.35);
+  --brand-10: oklch(0.422 0.1399 141.35);
+  --brand-11: oklch(0.77 0.1169 141.35);
+  --brand-12: oklch(0.94 0.039 141.35);
   --neutral-1: oklch(0.165 0 0);
   --neutral-2: oklch(0.195 0 0);
   --neutral-3: oklch(0.235 0 0);
